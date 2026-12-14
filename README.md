@@ -1,5 +1,5 @@
 # 🧪 Oxide TE-Predictor  
-# **Interpretable Machine Learning for Accelerated Design of Oxide Perovskite Thermoelectric Materials**
+# **Site-Specific Featurization in Interpretable Machine Learning for Oxide Perovskite Thermoelectrics**
 
 *Shivam Aggarwal, Amandeep Saha, and Tanmoy Maiti* 
 
