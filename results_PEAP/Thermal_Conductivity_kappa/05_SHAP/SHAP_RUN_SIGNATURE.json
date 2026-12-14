@@ -1,0 +1,20 @@
+{
+  "Model": "ExtraTrees_Optuna",
+  "Base_Model": "ExtraTrees",
+  "Feature_Names": [
+    "T",
+    "IE_A",
+    "IE_B",
+    "AD_A",
+    "AD_B",
+    "MP_B",
+    "BP_B",
+    "HF_A",
+    "Tf"
+  ],
+  "Total_Model_Samples": 3384,
+  "SHAP_Samples": 3384,
+  "SHAP_Max_Samples": null,
+  "SHAP_Random_State": 42,
+  "Sample_Indices_SHA256": "1f6ff8da7b46d5bb7a85553e15d8702afb2cc17d333875f3487b87838c79c1a6"
+}

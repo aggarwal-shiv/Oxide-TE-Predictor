@@ -1,0 +1,6 @@
+Target,Source,Metadata type,Number of features,Contains exact T,Feature names
+Seebeck,root['features'],Saved feature metadata,8,True,"T, IE_B, EN_A, EN_B, AD_A, AD_B, MP_A, HE_A"
+Sigma,root['features'],Saved feature metadata,9,True,"T, Z_A, IE_B, AD_B, MP_A, MP_B, BP_B, HF_B, Tf"
+Sigma,root['model'].feature_names_,Estimator attribute: feature_names_,9,False,"0, 1, 2, 3, 4, 5, 6, 7, 8"
+Kappa,root['features'],Saved feature metadata,9,True,"T, IE_A, IE_B, AD_A, AD_B, MP_B, BP_B, HF_A, Tf"
+zT,root['features'],Saved feature metadata,8,True,"T, IE_B, EA_A, AD_A, AD_B, HE_A, HF_A, Tf"

@@ -1,0 +1,8 @@
+{
+  "iterations": 1070,
+  "learning_rate": 0.02767878734793366,
+  "depth": 9,
+  "l2_leaf_reg": 17.125507064209916,
+  "random_strength": 2.924691077524218,
+  "bagging_temperature": 3.8104702827134282
+}

@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETED",
+  "model_training_samples": 3384,
+  "shap_samples": 3384,
+  "features": 9,
+  "runtime_seconds": 6.665691375732422
+}

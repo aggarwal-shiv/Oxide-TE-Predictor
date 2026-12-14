@@ -1,0 +1,8 @@
+{
+  "max_iter": 840,
+  "learning_rate": 0.23129065613380284,
+  "max_leaf_nodes": 52,
+  "max_depth": 18,
+  "min_samples_leaf": 89,
+  "l2_regularization": 1.051464800874258
+}

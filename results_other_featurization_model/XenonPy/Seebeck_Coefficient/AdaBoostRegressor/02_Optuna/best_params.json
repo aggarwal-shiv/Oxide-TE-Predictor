@@ -1,0 +1,8 @@
+{
+  "n_estimators": 213,
+  "learning_rate": 0.028525168257197506,
+  "loss": "exponential",
+  "max_depth": 10,
+  "min_samples_split": 3,
+  "min_samples_leaf": 1
+}

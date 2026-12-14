@@ -1,0 +1,386 @@
+2026-09-24 16:54:59,581 | INFO | ##############################################################################################################
+2026-09-24 16:54:59,581 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-24 16:54:59,581 | INFO | RAW TARGETS + OPTUNA
+2026-09-24 16:54:59,581 | INFO | ##############################################################################################################
+2026-09-24 16:54:59,581 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-24 16:54:59,581 | INFO | Target transformation: NONE
+2026-09-24 16:54:59,581 | INFO | Optuna enabled: False
+2026-09-24 16:54:59,581 | INFO | Optuna trials/model: 1000
+2026-09-24 16:54:59,588 | INFO | Optuna pruning: DISABLED
+2026-09-24 16:54:59,588 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-24 16:54:59,588 | INFO | GroupKFold splits: 5
+2026-09-24 16:54:59,590 | INFO | Correlation threshold: 0.9
+2026-09-24 16:54:59,590 | INFO | XGBoost available: True
+2026-09-24 16:54:59,590 | INFO | LightGBM available: True
+2026-09-24 16:54:59,590 | INFO | CatBoost available: True
+2026-09-24 16:54:59,591 | INFO | Optuna available: True
+2026-09-24 16:54:59,591 | INFO | SHAP available: True
+2026-09-24 16:56:14,003 | INFO | ##############################################################################################################
+2026-09-24 16:56:14,003 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-24 16:56:14,003 | INFO | RAW TARGETS + OPTUNA
+2026-09-24 16:56:14,003 | INFO | ##############################################################################################################
+2026-09-24 16:56:14,008 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-24 16:56:14,008 | INFO | Target transformation: NONE
+2026-09-24 16:56:14,010 | INFO | Optuna enabled: False
+2026-09-24 16:56:14,011 | INFO | Optuna trials/model: 1000
+2026-09-24 16:56:14,012 | INFO | Optuna pruning: DISABLED
+2026-09-24 16:56:14,013 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-24 16:56:14,014 | INFO | GroupKFold splits: 5
+2026-09-24 16:56:14,015 | INFO | Correlation threshold: 0.9
+2026-09-24 16:56:14,017 | INFO | XGBoost available: True
+2026-09-24 16:56:14,019 | INFO | LightGBM available: True
+2026-09-24 16:56:14,020 | INFO | CatBoost available: True
+2026-09-24 16:56:14,021 | INFO | Optuna available: True
+2026-09-24 16:56:14,021 | INFO | SHAP available: True
+2026-09-24 16:56:51,934 | INFO | ##############################################################################################################
+2026-09-24 16:56:51,935 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-24 16:56:51,935 | INFO | RAW TARGETS + OPTUNA
+2026-09-24 16:56:51,936 | INFO | ##############################################################################################################
+2026-09-24 16:56:51,936 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-24 16:56:51,937 | INFO | Target transformation: NONE
+2026-09-24 16:56:51,937 | INFO | Optuna enabled: True
+2026-09-24 16:56:51,939 | INFO | Optuna trials/model: 10
+2026-09-24 16:56:51,939 | INFO | Optuna pruning: DISABLED
+2026-09-24 16:56:51,939 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-24 16:56:51,940 | INFO | GroupKFold splits: 5
+2026-09-24 16:56:51,941 | INFO | Correlation threshold: 0.9
+2026-09-24 16:56:51,942 | INFO | XGBoost available: True
+2026-09-24 16:56:51,942 | INFO | LightGBM available: True
+2026-09-24 16:56:51,943 | INFO | CatBoost available: True
+2026-09-24 16:56:51,943 | INFO | Optuna available: True
+2026-09-24 16:56:51,943 | INFO | SHAP available: True
+2026-09-24 17:27:17,827 | INFO | Combined RFE figure saved in D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final
+2026-09-24 17:27:17,843 | INFO | 
+2026-09-24 17:27:17,843 | INFO | ====================================================================================================
+2026-09-24 17:27:17,843 | INFO | GRAND FINAL SUMMARY
+2026-09-24 17:27:17,847 | INFO | ====================================================================================================
+2026-09-24 17:27:17,848 | INFO | 
+ Target     Final_Model Optimization  Final_R2_Mean  Final_R2_STD  Final_MAE_Mean  Final_RMSE_Mean  Final_Selected_Features
+seebeck CatBoost_Optuna       Optuna       0.827315      0.050000        0.000043         0.000077                        9
+  sigma      ExtraTrees      Default       0.753499      0.121230     9003.194071     17981.476531                       16
+  kappa      ExtraTrees      Default       0.795710      0.043032        0.448333         0.632390                       15
+     zT      ExtraTrees      Default       0.787377      0.057203        0.023795         0.036337                       16
+2026-09-24 17:27:17,848 | INFO | 
+2026-09-24 17:27:17,852 | INFO | ##############################################################################################################
+2026-09-24 17:27:17,852 | INFO | ALL TARGETS PROCESSED
+2026-09-24 17:27:17,852 | INFO | Total runtime: 0.51 hours
+2026-09-24 17:27:17,852 | INFO | ##############################################################################################################
+2026-09-24 17:39:01,214 | INFO | ##############################################################################################################
+2026-09-24 17:39:01,214 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-24 17:39:01,214 | INFO | RAW TARGETS + OPTUNA
+2026-09-24 17:39:01,214 | INFO | ##############################################################################################################
+2026-09-24 17:39:01,221 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-24 17:39:01,222 | INFO | Target transformation: NONE
+2026-09-24 17:39:01,223 | INFO | Optuna enabled: True
+2026-09-24 17:39:01,223 | INFO | Optuna trials/model: 1000
+2026-09-24 17:39:01,223 | INFO | Optuna pruning: DISABLED
+2026-09-24 17:39:01,224 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-24 17:39:01,224 | INFO | GroupKFold splits: 5
+2026-09-24 17:39:01,225 | INFO | Correlation threshold: 0.9
+2026-09-24 17:39:01,225 | INFO | XGBoost available: True
+2026-09-24 17:39:01,227 | INFO | LightGBM available: True
+2026-09-24 17:39:01,227 | INFO | CatBoost available: True
+2026-09-24 17:39:01,228 | INFO | Optuna available: True
+2026-09-24 17:39:01,228 | INFO | SHAP available: True
+2026-09-26 06:10:34,457 | INFO | Combined RFE figure saved in D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final
+2026-09-26 06:10:34,477 | INFO | 
+2026-09-26 06:10:34,479 | INFO | ====================================================================================================
+2026-09-26 06:10:34,479 | INFO | GRAND FINAL SUMMARY
+2026-09-26 06:10:34,479 | INFO | ====================================================================================================
+2026-09-26 06:10:34,481 | INFO | 
+ Target                 Final_Model Optimization  Final_R2_Mean  Final_R2_STD  Final_MAE_Mean  Final_RMSE_Mean  Final_Selected_Features
+seebeck HistGradientBoosting_Optuna       Optuna       0.837707      0.024264        0.000046         0.000075                        8
+  sigma             CatBoost_Optuna       Optuna       0.779191      0.109516     8610.530238     16943.827494                       10
+  kappa           ExtraTrees_Optuna       Optuna       0.782708      0.042992        0.469675         0.652803                        7
+     zT           ExtraTrees_Optuna       Optuna       0.802664      0.053246        0.023490         0.035108                        8
+2026-09-26 06:10:34,482 | INFO | 
+2026-09-26 06:10:34,482 | INFO | ##############################################################################################################
+2026-09-26 06:10:34,484 | INFO | ALL TARGETS PROCESSED
+2026-09-26 06:10:34,484 | INFO | Total runtime: 36.53 hours
+2026-09-26 06:10:34,485 | INFO | ##############################################################################################################
+2026-09-26 15:15:22,346 | INFO | ##############################################################################################################
+2026-09-26 15:15:22,348 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:15:22,350 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:15:22,350 | INFO | ##############################################################################################################
+2026-09-26 15:15:22,351 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:15:22,351 | INFO | Target transformation: NONE
+2026-09-26 15:15:22,352 | INFO | Optuna enabled: True
+2026-09-26 15:15:22,352 | INFO | Optuna trials/model: 1000
+2026-09-26 15:15:22,353 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:15:22,353 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:15:22,354 | INFO | GroupKFold splits: 5
+2026-09-26 15:15:22,354 | INFO | Correlation threshold: 0.9
+2026-09-26 15:15:22,355 | INFO | XGBoost available: True
+2026-09-26 15:15:22,355 | INFO | LightGBM available: True
+2026-09-26 15:15:22,357 | INFO | CatBoost available: True
+2026-09-26 15:15:22,357 | INFO | Optuna available: True
+2026-09-26 15:15:22,358 | INFO | SHAP available: True
+2026-09-26 15:20:45,178 | INFO | ##############################################################################################################
+2026-09-26 15:20:45,178 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:20:45,179 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:20:45,179 | INFO | ##############################################################################################################
+2026-09-26 15:20:45,180 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:20:45,180 | INFO | Target transformation: NONE
+2026-09-26 15:20:45,180 | INFO | Optuna enabled: True
+2026-09-26 15:20:45,182 | INFO | Optuna trials/model: 1000
+2026-09-26 15:20:45,182 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:20:45,183 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:20:45,184 | INFO | GroupKFold splits: 5
+2026-09-26 15:20:45,184 | INFO | Correlation threshold: 0.9
+2026-09-26 15:20:45,185 | INFO | XGBoost available: True
+2026-09-26 15:20:45,185 | INFO | LightGBM available: True
+2026-09-26 15:20:45,186 | INFO | CatBoost available: True
+2026-09-26 15:20:45,186 | INFO | Optuna available: True
+2026-09-26 15:20:45,187 | INFO | SHAP available: True
+2026-09-26 15:22:10,807 | INFO | ##############################################################################################################
+2026-09-26 15:22:10,808 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:22:10,809 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:22:10,809 | INFO | ##############################################################################################################
+2026-09-26 15:22:10,810 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:22:10,810 | INFO | Target transformation: NONE
+2026-09-26 15:22:10,811 | INFO | Optuna enabled: True
+2026-09-26 15:22:10,811 | INFO | Optuna trials/model: 1000
+2026-09-26 15:22:10,813 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:22:10,813 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:22:10,814 | INFO | GroupKFold splits: 5
+2026-09-26 15:22:10,814 | INFO | Correlation threshold: 0.9
+2026-09-26 15:22:10,815 | INFO | XGBoost available: True
+2026-09-26 15:22:10,815 | INFO | LightGBM available: True
+2026-09-26 15:22:10,817 | INFO | CatBoost available: True
+2026-09-26 15:22:10,818 | INFO | Optuna available: True
+2026-09-26 15:22:10,818 | INFO | SHAP available: True
+2026-09-26 15:25:16,310 | INFO | ##############################################################################################################
+2026-09-26 15:25:16,310 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:25:16,312 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:25:16,312 | INFO | ##############################################################################################################
+2026-09-26 15:25:16,313 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:25:16,316 | INFO | Target transformation: NONE
+2026-09-26 15:25:16,317 | INFO | Optuna enabled: True
+2026-09-26 15:25:16,318 | INFO | Optuna trials/model: 1000
+2026-09-26 15:25:16,318 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:25:16,319 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:25:16,319 | INFO | GroupKFold splits: 5
+2026-09-26 15:25:16,320 | INFO | Correlation threshold: 0.9
+2026-09-26 15:25:16,321 | INFO | XGBoost available: True
+2026-09-26 15:25:16,322 | INFO | LightGBM available: True
+2026-09-26 15:25:16,322 | INFO | CatBoost available: True
+2026-09-26 15:25:16,323 | INFO | Optuna available: True
+2026-09-26 15:25:16,323 | INFO | SHAP available: True
+2026-09-26 15:25:31,580 | INFO | ##############################################################################################################
+2026-09-26 15:25:31,580 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:25:31,581 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:25:31,581 | INFO | ##############################################################################################################
+2026-09-26 15:25:31,582 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:25:31,582 | INFO | Target transformation: NONE
+2026-09-26 15:25:31,583 | INFO | Optuna enabled: True
+2026-09-26 15:25:31,584 | INFO | Optuna trials/model: 1000
+2026-09-26 15:25:31,585 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:25:31,585 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:25:31,586 | INFO | GroupKFold splits: 5
+2026-09-26 15:25:31,586 | INFO | Correlation threshold: 0.9
+2026-09-26 15:25:31,586 | INFO | XGBoost available: True
+2026-09-26 15:25:31,587 | INFO | LightGBM available: True
+2026-09-26 15:25:31,587 | INFO | CatBoost available: True
+2026-09-26 15:25:31,587 | INFO | Optuna available: True
+2026-09-26 15:25:31,588 | INFO | SHAP available: True
+2026-09-26 15:26:26,361 | INFO | ##############################################################################################################
+2026-09-26 15:26:26,362 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:26:26,362 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:26:26,362 | INFO | ##############################################################################################################
+2026-09-26 15:26:26,364 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:26:26,366 | INFO | Target transformation: NONE
+2026-09-26 15:26:26,366 | INFO | Optuna enabled: True
+2026-09-26 15:26:26,367 | INFO | Optuna trials/model: 1000
+2026-09-26 15:26:26,368 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:26:26,368 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:26:26,368 | INFO | GroupKFold splits: 5
+2026-09-26 15:26:26,369 | INFO | Correlation threshold: 0.9
+2026-09-26 15:26:26,369 | INFO | XGBoost available: True
+2026-09-26 15:26:26,371 | INFO | LightGBM available: True
+2026-09-26 15:26:26,372 | INFO | CatBoost available: True
+2026-09-26 15:26:26,372 | INFO | Optuna available: True
+2026-09-26 15:26:26,373 | INFO | SHAP available: True
+2026-09-26 15:30:20,718 | INFO | ##############################################################################################################
+2026-09-26 15:30:20,720 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:30:20,720 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:30:20,720 | INFO | ##############################################################################################################
+2026-09-26 15:30:20,721 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:30:20,722 | INFO | Target transformation: NONE
+2026-09-26 15:30:20,723 | INFO | Optuna enabled: True
+2026-09-26 15:30:20,723 | INFO | Optuna trials/model: 1000
+2026-09-26 15:30:20,723 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:30:20,724 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:30:20,725 | INFO | GroupKFold splits: 5
+2026-09-26 15:30:20,725 | INFO | Correlation threshold: 0.9
+2026-09-26 15:30:20,726 | INFO | XGBoost available: True
+2026-09-26 15:30:20,726 | INFO | LightGBM available: True
+2026-09-26 15:30:20,727 | INFO | CatBoost available: True
+2026-09-26 15:30:20,727 | INFO | Optuna available: True
+2026-09-26 15:30:20,727 | INFO | SHAP available: True
+2026-09-26 15:31:36,247 | INFO | ##############################################################################################################
+2026-09-26 15:31:36,247 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:31:36,247 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:31:36,249 | INFO | ##############################################################################################################
+2026-09-26 15:31:36,250 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:31:36,250 | INFO | Target transformation: NONE
+2026-09-26 15:31:36,250 | INFO | Optuna enabled: True
+2026-09-26 15:31:36,251 | INFO | Optuna trials/model: 1000
+2026-09-26 15:31:36,251 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:31:36,251 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:31:36,252 | INFO | GroupKFold splits: 5
+2026-09-26 15:31:36,252 | INFO | Correlation threshold: 0.9
+2026-09-26 15:31:36,253 | INFO | XGBoost available: True
+2026-09-26 15:31:36,253 | INFO | LightGBM available: True
+2026-09-26 15:31:36,254 | INFO | CatBoost available: True
+2026-09-26 15:31:36,254 | INFO | Optuna available: True
+2026-09-26 15:31:36,254 | INFO | SHAP available: True
+2026-09-26 15:33:11,191 | INFO | ##############################################################################################################
+2026-09-26 15:33:11,193 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:33:11,194 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:33:11,194 | INFO | ##############################################################################################################
+2026-09-26 15:33:11,196 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:33:11,196 | INFO | Target transformation: NONE
+2026-09-26 15:33:11,196 | INFO | Optuna enabled: True
+2026-09-26 15:33:11,197 | INFO | Optuna trials/model: 1000
+2026-09-26 15:33:11,197 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:33:11,198 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:33:11,198 | INFO | GroupKFold splits: 5
+2026-09-26 15:33:11,199 | INFO | Correlation threshold: 0.9
+2026-09-26 15:33:11,199 | INFO | XGBoost available: True
+2026-09-26 15:33:11,199 | INFO | LightGBM available: True
+2026-09-26 15:33:11,200 | INFO | CatBoost available: True
+2026-09-26 15:33:11,200 | INFO | Optuna available: True
+2026-09-26 15:33:11,201 | INFO | SHAP available: True
+2026-09-26 15:37:00,770 | INFO | ##############################################################################################################
+2026-09-26 15:37:00,770 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:37:00,770 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:37:00,771 | INFO | ##############################################################################################################
+2026-09-26 15:37:00,772 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:37:00,772 | INFO | Target transformation: NONE
+2026-09-26 15:37:00,773 | INFO | Optuna enabled: True
+2026-09-26 15:37:00,774 | INFO | Optuna trials/model: 1000
+2026-09-26 15:37:00,774 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:37:00,774 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:37:00,775 | INFO | GroupKFold splits: 5
+2026-09-26 15:37:00,776 | INFO | Correlation threshold: 0.9
+2026-09-26 15:37:00,776 | INFO | XGBoost available: True
+2026-09-26 15:37:00,777 | INFO | LightGBM available: True
+2026-09-26 15:37:00,777 | INFO | CatBoost available: True
+2026-09-26 15:37:00,778 | INFO | Optuna available: True
+2026-09-26 15:37:00,778 | INFO | SHAP available: True
+2026-09-26 15:46:26,763 | INFO | ##############################################################################################################
+2026-09-26 15:46:26,764 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:46:26,764 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:46:26,765 | INFO | ##############################################################################################################
+2026-09-26 15:46:26,766 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:46:26,766 | INFO | Target transformation: NONE
+2026-09-26 15:46:26,766 | INFO | Optuna enabled: True
+2026-09-26 15:46:26,767 | INFO | Optuna trials/model: 1000
+2026-09-26 15:46:26,767 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:46:26,768 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:46:26,768 | INFO | GroupKFold splits: 5
+2026-09-26 15:46:26,769 | INFO | Correlation threshold: 0.9
+2026-09-26 15:46:26,770 | INFO | XGBoost available: True
+2026-09-26 15:46:26,770 | INFO | LightGBM available: True
+2026-09-26 15:46:26,771 | INFO | CatBoost available: True
+2026-09-26 15:46:26,772 | INFO | Optuna available: True
+2026-09-26 15:46:26,772 | INFO | SHAP available: True
+2026-09-26 15:53:12,146 | INFO | ##############################################################################################################
+2026-09-26 15:53:12,147 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-09-26 15:53:12,148 | INFO | RAW TARGETS + OPTUNA
+2026-09-26 15:53:12,148 | INFO | ##############################################################################################################
+2026-09-26 15:53:12,149 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-09-26 15:53:12,150 | INFO | Target transformation: NONE
+2026-09-26 15:53:12,151 | INFO | Optuna enabled: True
+2026-09-26 15:53:12,151 | INFO | Optuna trials/model: 1000
+2026-09-26 15:53:12,151 | INFO | Optuna pruning: DISABLED
+2026-09-26 15:53:12,152 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-09-26 15:53:12,153 | INFO | GroupKFold splits: 5
+2026-09-26 15:53:12,153 | INFO | Correlation threshold: 0.9
+2026-09-26 15:53:12,153 | INFO | XGBoost available: True
+2026-09-26 15:53:12,155 | INFO | LightGBM available: True
+2026-09-26 15:53:12,155 | INFO | CatBoost available: True
+2026-09-26 15:53:12,156 | INFO | Optuna available: True
+2026-09-26 15:53:12,156 | INFO | SHAP available: True
+2026-09-27 14:59:31,792 | INFO | Combined RFE figure saved in D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final
+2026-09-27 14:59:31,819 | INFO | 
+2026-09-27 14:59:31,819 | INFO | ====================================================================================================
+2026-09-27 14:59:31,819 | INFO | GRAND FINAL SUMMARY
+2026-09-27 14:59:31,820 | INFO | ====================================================================================================
+2026-09-27 14:59:31,826 | INFO | 
+ Target                 Final_Model Optimization  Final_R2_Mean  Final_R2_STD  Final_MAE_Mean  Final_RMSE_Mean  Final_Selected_Features
+seebeck HistGradientBoosting_Optuna       Optuna       0.837707      0.024264        0.000046         0.000075                        8
+  sigma             CatBoost_Optuna       Optuna       0.779191      0.109516     8610.530238     16943.827494                       10
+  kappa           ExtraTrees_Optuna       Optuna       0.782708      0.042992        0.469675         0.652803                        7
+     zT           ExtraTrees_Optuna       Optuna       0.802664      0.053246        0.023490         0.035108                        8
+2026-09-27 14:59:31,826 | INFO | 
+2026-09-27 14:59:31,827 | INFO | ##############################################################################################################
+2026-09-27 14:59:31,828 | INFO | ALL TARGETS PROCESSED
+2026-09-27 14:59:31,828 | INFO | Total runtime: 23.11 hours
+2026-09-27 14:59:31,828 | INFO | ##############################################################################################################
+2026-10-11 18:01:32,366 | INFO | ##############################################################################################################
+2026-10-11 18:01:32,366 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-10-11 18:01:32,366 | INFO | RAW TARGETS + OPTUNA
+2026-10-11 18:01:32,366 | INFO | ##############################################################################################################
+2026-10-11 18:01:32,366 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\data\3_1.xlsx
+2026-10-11 18:01:32,369 | INFO | Target transformation: NONE
+2026-10-11 18:01:32,369 | INFO | Optuna enabled: True
+2026-10-11 18:01:32,371 | INFO | Optuna trials/model: 1000
+2026-10-11 18:01:32,371 | INFO | Optuna pruning: DISABLED
+2026-10-11 18:01:32,371 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-10-11 18:01:32,372 | INFO | GroupKFold splits: 5
+2026-10-11 18:01:32,372 | INFO | Correlation threshold: 0.9
+2026-10-11 18:01:32,372 | INFO | XGBoost available: True
+2026-10-11 18:01:32,372 | INFO | LightGBM available: True
+2026-10-11 18:01:32,373 | INFO | CatBoost available: True
+2026-10-11 18:01:32,373 | INFO | Optuna available: True
+2026-10-11 18:01:32,373 | INFO | SHAP available: True
+2026-10-11 19:48:43,805 | INFO | Combined RFE figure saved in D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2
+2026-10-11 19:48:43,825 | INFO | 
+2026-10-11 19:48:43,826 | INFO | ====================================================================================================
+2026-10-11 19:48:43,826 | INFO | GRAND FINAL SUMMARY
+2026-10-11 19:48:43,827 | INFO | ====================================================================================================
+2026-10-11 19:48:43,830 | INFO | 
+ Target       Final_Model Optimization  Final_R2_Mean  Final_R2_STD  Final_MAE_Mean  Final_RMSE_Mean  Final_Selected_Features
+seebeck ExtraTrees_Optuna       Optuna       0.821200      0.076220        0.000042         0.000079                        8
+  sigma   CatBoost_Optuna       Optuna       0.828079      0.044982     8366.077078     16208.673325                        9
+  kappa ExtraTrees_Optuna       Optuna       0.765927      0.092809        0.480230         0.670189                        9
+     zT ExtraTrees_Optuna       Optuna       0.797874      0.065078        0.023629         0.035426                        8
+2026-10-11 19:48:43,831 | INFO | 
+2026-10-11 19:48:43,832 | INFO | ##############################################################################################################
+2026-10-11 19:48:43,832 | INFO | ALL TARGETS PROCESSED
+2026-10-11 19:48:43,832 | INFO | Total runtime: 1.79 hours
+2026-10-11 19:48:43,833 | INFO | ##############################################################################################################
+2026-10-13 22:18:58,773 | INFO | ##############################################################################################################
+2026-10-13 22:18:58,773 | INFO | OXIDE PEROVSKITE ML PIPELINE
+2026-10-13 22:18:58,773 | INFO | RAW TARGETS + OPTUNA
+2026-10-13 22:18:58,773 | INFO | ##############################################################################################################
+2026-10-13 22:18:58,778 | INFO | Input file: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\data\featurized_data.xlsx
+2026-10-13 22:18:58,779 | INFO | Target transformation: NONE
+2026-10-13 22:18:58,779 | INFO | Optuna enabled: True
+2026-10-13 22:18:58,779 | INFO | Optuna trials/model: 1000
+2026-10-13 22:18:58,780 | INFO | Optuna pruning: DISABLED
+2026-10-13 22:18:58,780 | INFO | SHAP mode: ALL DATA — NO SAMPLE CAP
+2026-10-13 22:18:58,781 | INFO | GroupKFold splits: 5
+2026-10-13 22:18:58,782 | INFO | Correlation threshold: 0.9
+2026-10-13 22:18:58,783 | INFO | XGBoost available: True
+2026-10-13 22:18:58,784 | INFO | LightGBM available: True
+2026-10-13 22:18:58,784 | INFO | CatBoost available: True
+2026-10-13 22:18:58,784 | INFO | Optuna available: True
+2026-10-13 22:18:58,785 | INFO | SHAP available: True
+2026-10-13 22:28:13,409 | INFO | Combined RFE figure saved in D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP
+2026-10-13 22:28:13,429 | INFO | 
+2026-10-13 22:28:13,438 | INFO | ====================================================================================================
+2026-10-13 22:28:13,440 | INFO | GRAND FINAL SUMMARY
+2026-10-13 22:28:13,441 | INFO | ====================================================================================================
+2026-10-13 22:28:13,451 | INFO | 
+ Target       Final_Model Optimization  Final_R2_Mean  Final_R2_STD  Final_MAE_Mean  Final_RMSE_Mean  Final_Selected_Features
+seebeck ExtraTrees_Optuna       Optuna       0.821200      0.076220        0.000042         0.000079                        8
+  sigma   CatBoost_Optuna       Optuna       0.828079      0.044982     8366.077078     16208.673325                        9
+  kappa ExtraTrees_Optuna       Optuna       0.765927      0.092809        0.480230         0.670189                        9
+     zT ExtraTrees_Optuna       Optuna       0.797874      0.065078        0.023629         0.035426                        8
+2026-10-13 22:28:13,452 | INFO | 
+2026-10-13 22:28:13,453 | INFO | ##############################################################################################################
+2026-10-13 22:28:13,453 | INFO | ALL TARGETS PROCESSED
+2026-10-13 22:28:13,454 | INFO | Total runtime: 0.15 hours
+2026-10-13 22:28:13,455 | INFO | ##############################################################################################################

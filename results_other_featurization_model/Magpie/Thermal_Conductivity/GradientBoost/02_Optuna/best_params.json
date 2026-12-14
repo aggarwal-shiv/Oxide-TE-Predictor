@@ -1,0 +1,9 @@
+{
+  "n_estimators": 511,
+  "learning_rate": 0.02687156113742373,
+  "max_depth": 10,
+  "min_samples_split": 12,
+  "min_samples_leaf": 1,
+  "subsample": 0.5270683677570254,
+  "max_features": null
+}

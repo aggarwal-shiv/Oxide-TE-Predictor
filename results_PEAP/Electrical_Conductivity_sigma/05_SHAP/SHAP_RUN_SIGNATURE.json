@@ -1,0 +1,20 @@
+{
+  "Model": "CatBoost_Optuna",
+  "Base_Model": "CatBoost",
+  "Feature_Names": [
+    "T",
+    "Z_A",
+    "IE_B",
+    "AD_B",
+    "MP_A",
+    "MP_B",
+    "BP_B",
+    "HF_B",
+    "Tf"
+  ],
+  "Total_Model_Samples": 4495,
+  "SHAP_Samples": 4495,
+  "SHAP_Max_Samples": null,
+  "SHAP_Random_State": 42,
+  "Sample_Indices_SHA256": "e11c624be0e4fdd930d694bf493120b61aaf713bf6ac31ec7e9e7f124e6d1276"
+}

@@ -1,0 +1,8 @@
+{
+  "n_estimators": 403,
+  "learning_rate": 0.6757000868757177,
+  "loss": "square",
+  "max_depth": 8,
+  "min_samples_split": 19,
+  "min_samples_leaf": 2
+}

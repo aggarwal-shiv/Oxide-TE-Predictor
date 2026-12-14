@@ -1,0 +1,1059 @@
+2026-09-24 17:19:35,467 | INFO | 
+2026-09-24 17:19:35,468 | INFO | ####################################################################################################
+2026-09-24 17:19:35,468 | INFO | STARTING PIPELINE FOR: Figure of Merit zT
+2026-09-24 17:19:35,468 | INFO | ####################################################################################################
+2026-09-24 17:19:35,494 | INFO | Available sheets: ['seebeck', 'sigma', 'kappa', 'zT']
+2026-09-24 17:19:36,196 | INFO | Rows loaded: 3,863
+2026-09-24 17:19:36,197 | INFO | Columns loaded: 29
+2026-09-24 17:19:36,200 | INFO | Composition column: composition
+2026-09-24 17:19:36,200 | INFO | Target column: zT
+2026-09-24 17:19:36,204 | INFO | Removed missing target rows: 0
+2026-09-24 17:19:36,205 | INFO | Applied target bounds [0.0, 0.5]; removed 53 rows.
+2026-09-24 17:19:36,258 | INFO | Removed invalid compositions: 0
+2026-09-24 17:19:36,261 | INFO | Removed exact duplicate rows: 0
+2026-09-24 17:19:36,261 | INFO | Final usable rows: 3,810
+2026-09-24 17:19:36,269 | INFO | Unique compositions: 346
+2026-09-24 17:19:37,277 | INFO | Raw numeric features: 23
+2026-09-24 17:19:37,405 | INFO | Correlation filtering: 23 input descriptors -> 16 retained representatives; 7 removed.
+2026-09-24 17:19:37,405 | INFO | No correlated group is removed wholesale: one representative is retained.
+2026-09-24 17:19:37,414 | INFO | Running Group-RFECV on 16 features (evaluating exactly 1–16 features)...
+2026-09-24 17:20:10,436 | INFO | RFECV absolute maximum: 7 features (R²=0.794964).
+2026-09-24 17:20:10,436 | INFO | RFE stable onset: 16 features; selected 16 features after adding 0 feature(s) inside the stable region (requested buffer=2).
+2026-09-24 17:20:10,436 | INFO | Only one optimization point/line is used for the RFE plot: the stable optimum.
+2026-09-24 17:20:11,744 | INFO | 
+2026-09-24 17:20:11,744 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:11,744 | INFO | DEFAULT MODEL: RandomForest
+2026-09-24 17:20:11,744 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:11,749 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\RandomForest
+2026-09-24 17:20:17,283 | INFO | RandomForest: R2=0.744943
+2026-09-24 17:20:17,283 | INFO | 
+2026-09-24 17:20:17,283 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:17,283 | INFO | DEFAULT MODEL: ExtraTrees
+2026-09-24 17:20:17,283 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:17,290 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\ExtraTrees
+2026-09-24 17:20:21,035 | INFO | ExtraTrees: R2=0.787377
+2026-09-24 17:20:21,035 | INFO | 
+2026-09-24 17:20:21,035 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:21,035 | INFO | DEFAULT MODEL: GradientBoost
+2026-09-24 17:20:21,040 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:21,041 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\GradientBoost
+2026-09-24 17:20:26,180 | INFO | GradientBoost: R2=0.711767
+2026-09-24 17:20:26,180 | INFO | 
+2026-09-24 17:20:26,180 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:26,180 | INFO | DEFAULT MODEL: AdaBoost
+2026-09-24 17:20:26,180 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:26,182 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\AdaBoost
+2026-09-24 17:20:32,308 | INFO | AdaBoost: R2=0.630142
+2026-09-24 17:20:32,308 | INFO | 
+2026-09-24 17:20:32,308 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:32,315 | INFO | DEFAULT MODEL: XGBoost
+2026-09-24 17:20:32,316 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:32,317 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\XGBoost
+2026-09-24 17:20:34,036 | INFO | XGBoost: R2=0.751954
+2026-09-24 17:20:34,037 | INFO | 
+2026-09-24 17:20:34,037 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:34,037 | INFO | DEFAULT MODEL: LightGBM
+2026-09-24 17:20:34,039 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:34,039 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\LightGBM
+2026-09-24 17:20:35,475 | INFO | LightGBM: R2=0.753304
+2026-09-24 17:20:35,475 | INFO | 
+2026-09-24 17:20:35,475 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:35,475 | INFO | DEFAULT MODEL: CatBoost
+2026-09-24 17:20:35,479 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:35,480 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\CatBoost
+2026-09-24 17:20:38,845 | INFO | CatBoost: R2=0.763968
+2026-09-24 17:20:38,848 | INFO | 
+2026-09-24 17:20:38,848 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:38,848 | INFO | DEFAULT MODEL: HistGradientBoosting
+2026-09-24 17:20:38,848 | INFO | ------------------------------------------------------------------------------------------
+2026-09-24 17:20:38,852 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\HistGradientBoosting
+2026-09-24 17:20:41,648 | INFO | HistGradientBoosting: R2=0.747531
+2026-09-24 17:20:41,667 | INFO | 
+2026-09-24 17:20:41,667 | INFO | ==========================================================================================
+2026-09-24 17:20:41,668 | INFO | OPTUNA MODEL: RandomForest
+2026-09-24 17:20:41,668 | INFO | ==========================================================================================
+2026-09-24 17:20:41,669 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\RandomForest
+2026-09-24 17:20:41,789 | INFO | RandomForest: existing trials=0, new trials=10
+2026-09-24 17:20:41,789 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-24 17:21:10,607 | INFO | Optuna trial states for RandomForest: {'COMPLETE': 10}
+2026-09-24 17:21:10,611 | INFO | Best Optuna objective for RandomForest: 0.764808
+2026-09-24 17:21:10,611 | INFO | Best parameters: {'n_estimators': 976, 'max_depth': 26, 'min_samples_split': 6, 'min_samples_leaf': 2, 'max_features': 0.5, 'bootstrap': True}
+2026-09-24 17:21:16,577 | INFO | Re-evaluated RandomForest_Optuna: Group-CV R2=0.764808
+2026-09-24 17:21:16,577 | INFO | 
+2026-09-24 17:21:16,577 | INFO | ==========================================================================================
+2026-09-24 17:21:16,577 | INFO | OPTUNA MODEL: ExtraTrees
+2026-09-24 17:21:16,577 | INFO | ==========================================================================================
+2026-09-24 17:21:16,582 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\ExtraTrees
+2026-09-24 17:21:16,709 | INFO | ExtraTrees: existing trials=0, new trials=10
+2026-09-24 17:21:16,710 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-24 17:21:40,022 | INFO | Optuna trial states for ExtraTrees: {'COMPLETE': 10}
+2026-09-24 17:21:40,028 | INFO | Best Optuna objective for ExtraTrees: 0.782079
+2026-09-24 17:21:40,028 | INFO | Best parameters: {'n_estimators': 976, 'max_depth': 26, 'min_samples_split': 6, 'min_samples_leaf': 2, 'max_features': 0.5, 'bootstrap': True}
+2026-09-24 17:21:44,992 | INFO | Re-evaluated ExtraTrees_Optuna: Group-CV R2=0.782079
+2026-09-24 17:21:44,992 | INFO | 
+2026-09-24 17:21:44,992 | INFO | ==========================================================================================
+2026-09-24 17:21:44,992 | INFO | OPTUNA MODEL: GradientBoost
+2026-09-24 17:21:44,992 | INFO | ==========================================================================================
+2026-09-24 17:21:44,995 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\GradientBoost
+2026-09-24 17:21:45,118 | INFO | GradientBoost: existing trials=0, new trials=10
+2026-09-24 17:21:45,119 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-24 17:22:46,261 | INFO | Optuna trial states for GradientBoost: {'COMPLETE': 10}
+2026-09-24 17:22:46,264 | INFO | Best Optuna objective for GradientBoost: 0.769776
+2026-09-24 17:22:46,265 | INFO | Best parameters: {'n_estimators': 489, 'learning_rate': 0.01647477394109053, 'max_depth': 7, 'min_samples_split': 4, 'min_samples_leaf': 3, 'subsample': 0.6831809216468459, 'max_features': 'log2'}
+2026-09-24 17:22:51,141 | INFO | Re-evaluated GradientBoost_Optuna: Group-CV R2=0.769776
+2026-09-24 17:22:51,141 | INFO | 
+2026-09-24 17:22:51,141 | INFO | ==========================================================================================
+2026-09-24 17:22:51,141 | INFO | OPTUNA MODEL: XGBoost
+2026-09-24 17:22:51,141 | INFO | ==========================================================================================
+2026-09-24 17:22:51,147 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\XGBoost
+2026-09-24 17:22:51,267 | INFO | XGBoost: existing trials=0, new trials=10
+2026-09-24 17:22:51,268 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-24 17:22:57,090 | INFO | Optuna trial states for XGBoost: {'COMPLETE': 10}
+2026-09-24 17:22:57,095 | INFO | Best Optuna objective for XGBoost: 0.595709
+2026-09-24 17:22:57,095 | INFO | Best parameters: {'n_estimators': 504, 'max_depth': 3, 'learning_rate': 0.08234548958371457, 'min_child_weight': 7, 'subsample': 0.5610191174223894, 'colsample_bytree': 0.7475884550556351, 'gamma': 0.17194260557609198, 'reg_alpha': 1.527156759251193, 'reg_lambda': 2.133142332373004e-06}
+2026-09-24 17:22:57,753 | INFO | Re-evaluated XGBoost_Optuna: Group-CV R2=0.595709
+2026-09-24 17:22:57,753 | INFO | 
+2026-09-24 17:22:57,753 | INFO | ==========================================================================================
+2026-09-24 17:22:57,753 | INFO | OPTUNA MODEL: LightGBM
+2026-09-24 17:22:57,753 | INFO | ==========================================================================================
+2026-09-24 17:22:57,756 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\LightGBM
+2026-09-24 17:22:57,871 | INFO | LightGBM: existing trials=0, new trials=10
+2026-09-24 17:22:57,871 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-24 17:23:06,885 | INFO | Optuna trial states for LightGBM: {'COMPLETE': 10}
+2026-09-24 17:23:06,889 | INFO | Best Optuna objective for LightGBM: 0.762815
+2026-09-24 17:23:06,891 | INFO | Best parameters: {'n_estimators': 879, 'learning_rate': 0.005439667429522981, 'num_leaves': 98, 'max_depth': 17, 'min_child_samples': 25, 'subsample': 0.5909124836035503, 'colsample_bytree': 0.5917022549267169, 'reg_alpha': 5.472429642032198e-06, 'reg_lambda': 0.00052821153945323}
+2026-09-24 17:23:11,297 | INFO | Re-evaluated LightGBM_Optuna: Group-CV R2=0.762815
+2026-09-24 17:23:11,297 | INFO | 
+2026-09-24 17:23:11,297 | INFO | ==========================================================================================
+2026-09-24 17:23:11,297 | INFO | OPTUNA MODEL: CatBoost
+2026-09-24 17:23:11,297 | INFO | ==========================================================================================
+2026-09-24 17:23:11,309 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\CatBoost
+2026-09-24 17:23:11,431 | INFO | CatBoost: existing trials=0, new trials=10
+2026-09-24 17:23:11,432 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-24 17:25:43,010 | INFO | Optuna trial states for CatBoost: {'COMPLETE': 10}
+2026-09-24 17:25:43,016 | INFO | Best Optuna objective for CatBoost: 0.759830
+2026-09-24 17:25:43,016 | INFO | Best parameters: {'iterations': 258, 'depth': 9, 'learning_rate': 0.05859268690985102, 'l2_leaf_reg': 1.1103027007359598, 'random_strength': 1.5320059381854043e-08, 'bagging_temperature': 4.8495492608099715}
+2026-09-24 17:25:50,594 | INFO | Re-evaluated CatBoost_Optuna: Group-CV R2=0.759830
+2026-09-24 17:25:50,594 | INFO | 
+2026-09-24 17:25:50,594 | INFO | ==========================================================================================
+2026-09-24 17:25:50,594 | INFO | OPTUNA MODEL: HistGradientBoosting
+2026-09-24 17:25:50,594 | INFO | ==========================================================================================
+2026-09-24 17:25:50,594 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\HistGradientBoosting
+2026-09-24 17:25:50,702 | INFO | HistGradientBoosting: existing trials=0, new trials=10
+2026-09-24 17:25:50,702 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-24 17:26:23,367 | INFO | Optuna trial states for HistGradientBoosting: {'COMPLETE': 10}
+2026-09-24 17:26:23,370 | INFO | Best Optuna objective for HistGradientBoosting: 0.749994
+2026-09-24 17:26:23,370 | INFO | Best parameters: {'max_iter': 850, 'learning_rate': 0.011927270244911253, 'max_leaf_nodes': 22, 'max_depth': 5, 'min_samples_leaf': 34, 'l2_regularization': 0.00052821153945323}
+2026-09-24 17:26:27,217 | INFO | Re-evaluated HistGradientBoosting_Optuna: Group-CV R2=0.749994
+2026-09-24 17:26:27,248 | INFO | Final model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\04_Final_Model
+2026-09-24 17:26:27,248 | INFO | Final model label: ExtraTrees
+2026-09-24 17:26:27,248 | INFO | Final estimator: ExtraTrees
+2026-09-24 17:26:27,248 | INFO | Final parameters: {}
+2026-09-24 17:26:28,138 | INFO | Final model saved: FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\04_Final_Model\FINAL_BEST_MODEL.pkl
+2026-09-24 17:26:28,162 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\05_SHAP
+2026-09-24 17:26:28,162 | INFO | 
+2026-09-24 17:26:28,162 | INFO | ====================================================================================================
+2026-09-24 17:26:28,162 | INFO | STARTING SHAP ANALYSIS
+2026-09-24 17:26:28,162 | INFO | ====================================================================================================
+2026-09-24 17:26:28,162 | INFO | Model: ExtraTrees
+2026-09-24 17:26:28,162 | INFO | Model-training rows: 3,810
+2026-09-24 17:26:28,162 | INFO | SHAP explanation rows: 100
+2026-09-24 17:26:28,162 | INFO | SHAP_MAX_SAMPLES: 100
+2026-09-24 17:26:28,162 | INFO | SHAP sample mode: DETERMINISTIC_SUBSET
+2026-09-24 17:26:28,162 | INFO | SHAP batch size: 200
+2026-09-24 17:26:28,162 | INFO | SHAP feature perturbation: tree_path_dependent
+2026-09-24 17:26:28,162 | INFO | SHAP check_additivity: False
+2026-09-24 17:26:28,197 | INFO | Fitting final model on ALL selected data...
+2026-09-24 17:26:28,880 | INFO | Final model fitting completed.
+2026-09-24 17:26:28,884 | INFO | Creating TreeExplainer...
+2026-09-24 17:26:29,029 | INFO | TreeExplainer created successfully.
+2026-09-24 17:26:29,037 | INFO | Calculating SHAP batch 1/1 (0:100; 100 samples)...
+2026-09-24 17:27:15,209 | INFO | SHAP batch 1/1 completed in 46.17 s | progress 100/100 (100.0%) | rate 2.13 samples/s | ETA 0.0 min
+2026-09-24 17:27:15,209 | INFO | SHAP matrix shape: (100, 16)
+2026-09-24 17:27:15,259 | INFO | SHAP additivity diagnostic on first 50 SHAP rows: max error = 7.382983e-15
+2026-09-24 17:27:15,676 | INFO | SHAP COMPLETED in 47.51 seconds (0.79 minutes)
+2026-09-24 17:27:15,678 | INFO | SHAP matrix exported: 100 rows × 16 features
+2026-09-24 17:27:15,678 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\05_SHAP
+2026-09-24 17:27:15,759 | INFO | 
+2026-09-24 17:27:15,759 | INFO | ====================================================================================================
+2026-09-24 17:27:15,759 | INFO | FINISHED: Figure of Merit zT
+2026-09-24 17:27:15,759 | INFO | FINAL MODEL: ExtraTrees
+2026-09-24 17:27:15,759 | INFO | FINAL GROUP-CV R2: 0.787377
+2026-09-24 17:27:15,759 | INFO | ====================================================================================================
+2026-09-25 19:32:34,038 | INFO | 
+2026-09-25 19:32:34,038 | INFO | ####################################################################################################
+2026-09-25 19:32:34,038 | INFO | STARTING PIPELINE FOR: Figure of Merit zT
+2026-09-25 19:32:34,038 | INFO | ####################################################################################################
+2026-09-25 19:32:34,076 | INFO | Available sheets: ['seebeck', 'sigma', 'kappa', 'zT']
+2026-09-25 19:32:34,796 | INFO | Rows loaded: 3,863
+2026-09-25 19:32:34,796 | INFO | Columns loaded: 29
+2026-09-25 19:32:34,797 | INFO | Composition column: composition
+2026-09-25 19:32:34,798 | INFO | Target column: zT
+2026-09-25 19:32:34,800 | INFO | Removed missing target rows: 0
+2026-09-25 19:32:34,802 | INFO | Applied target bounds [0.0, 0.5]; removed 53 rows.
+2026-09-25 19:32:34,851 | INFO | Removed invalid compositions: 0
+2026-09-25 19:32:34,858 | INFO | Removed exact duplicate rows: 0
+2026-09-25 19:32:34,859 | INFO | Final usable rows: 3,810
+2026-09-25 19:32:34,860 | INFO | Unique compositions: 346
+2026-09-25 19:32:35,998 | INFO | Raw numeric features: 23
+2026-09-25 19:32:36,120 | INFO | Correlation filtering: 23 input descriptors -> 16 retained representatives; 7 removed.
+2026-09-25 19:32:36,120 | INFO | No correlated group is removed wholesale: one representative is retained.
+2026-09-25 19:32:36,122 | INFO | Running Group-RFECV on 16 features (evaluating exactly 1–16 features)...
+2026-09-25 19:33:14,599 | INFO | RFECV absolute maximum: 7 features (R²=0.794964).
+2026-09-25 19:33:14,599 | INFO | RFE stable onset: 6 features; selected 8 features after adding 2 feature(s) inside the stable region (requested buffer=2).
+2026-09-25 19:33:14,599 | INFO | Only one optimization point/line is used for the RFE plot: the stable optimum.
+2026-09-25 19:33:15,678 | INFO | 
+2026-09-25 19:33:15,679 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:15,680 | INFO | DEFAULT MODEL: RandomForest
+2026-09-25 19:33:15,680 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:15,681 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\RandomForest
+2026-09-25 19:33:20,026 | INFO | RandomForest: R2=0.750189
+2026-09-25 19:33:20,027 | INFO | 
+2026-09-25 19:33:20,027 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:20,027 | INFO | DEFAULT MODEL: ExtraTrees
+2026-09-25 19:33:20,028 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:20,030 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\ExtraTrees
+2026-09-25 19:33:23,370 | INFO | ExtraTrees: R2=0.795770
+2026-09-25 19:33:23,371 | INFO | 
+2026-09-25 19:33:23,371 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:23,372 | INFO | DEFAULT MODEL: GradientBoost
+2026-09-25 19:33:23,372 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:23,373 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\GradientBoost
+2026-09-25 19:33:27,200 | INFO | GradientBoost: R2=0.728688
+2026-09-25 19:33:27,201 | INFO | 
+2026-09-25 19:33:27,201 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:27,202 | INFO | DEFAULT MODEL: AdaBoost
+2026-09-25 19:33:27,202 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:27,203 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\AdaBoost
+2026-09-25 19:33:32,224 | INFO | AdaBoost: R2=0.610888
+2026-09-25 19:33:32,225 | INFO | 
+2026-09-25 19:33:32,225 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:32,225 | INFO | DEFAULT MODEL: XGBoost
+2026-09-25 19:33:32,227 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:32,228 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\XGBoost
+2026-09-25 19:33:33,861 | INFO | XGBoost: R2=0.749519
+2026-09-25 19:33:33,861 | INFO | 
+2026-09-25 19:33:33,862 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:33,862 | INFO | DEFAULT MODEL: LightGBM
+2026-09-25 19:33:33,862 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:33,863 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\LightGBM
+2026-09-25 19:33:35,810 | INFO | LightGBM: R2=0.749064
+2026-09-25 19:33:35,811 | INFO | 
+2026-09-25 19:33:35,812 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:35,812 | INFO | DEFAULT MODEL: CatBoost
+2026-09-25 19:33:35,813 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:35,813 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\CatBoost
+2026-09-25 19:33:39,009 | INFO | CatBoost: R2=0.766642
+2026-09-25 19:33:39,009 | INFO | 
+2026-09-25 19:33:39,009 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:39,011 | INFO | DEFAULT MODEL: HistGradientBoosting
+2026-09-25 19:33:39,011 | INFO | ------------------------------------------------------------------------------------------
+2026-09-25 19:33:39,012 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\HistGradientBoosting
+2026-09-25 19:33:41,655 | INFO | HistGradientBoosting: R2=0.751592
+2026-09-25 19:33:41,673 | INFO | 
+2026-09-25 19:33:41,673 | INFO | ==========================================================================================
+2026-09-25 19:33:41,674 | INFO | OPTUNA MODEL: RandomForest
+2026-09-25 19:33:41,674 | INFO | ==========================================================================================
+2026-09-25 19:33:41,675 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\RandomForest
+2026-09-25 19:33:41,716 | INFO | RandomForest: existing trials=10, new trials=990
+2026-09-25 19:33:41,717 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-25 20:06:00,296 | INFO | Optuna trial states for RandomForest: {'COMPLETE': 1000}
+2026-09-25 20:06:00,301 | INFO | Best Optuna objective for RandomForest: 0.778913
+2026-09-25 20:06:00,302 | INFO | Best parameters: {'n_estimators': 262, 'max_depth': 29, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_features': 'log2', 'bootstrap': True}
+2026-09-25 20:06:02,672 | INFO | Re-evaluated RandomForest_Optuna: Group-CV R2=0.778913
+2026-09-25 20:06:02,675 | INFO | 
+2026-09-25 20:06:02,675 | INFO | ==========================================================================================
+2026-09-25 20:06:02,676 | INFO | OPTUNA MODEL: ExtraTrees
+2026-09-25 20:06:02,676 | INFO | ==========================================================================================
+2026-09-25 20:06:02,677 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\ExtraTrees
+2026-09-25 20:06:02,715 | INFO | ExtraTrees: existing trials=10, new trials=990
+2026-09-25 20:06:02,717 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-25 20:27:35,858 | INFO | Optuna trial states for ExtraTrees: {'COMPLETE': 1000}
+2026-09-25 20:27:35,862 | INFO | Best Optuna objective for ExtraTrees: 0.802664
+2026-09-25 20:27:35,863 | INFO | Best parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-09-25 20:27:37,768 | INFO | Re-evaluated ExtraTrees_Optuna: Group-CV R2=0.802664
+2026-09-25 20:27:37,771 | INFO | 
+2026-09-25 20:27:37,772 | INFO | ==========================================================================================
+2026-09-25 20:27:37,773 | INFO | OPTUNA MODEL: GradientBoost
+2026-09-25 20:27:37,773 | INFO | ==========================================================================================
+2026-09-25 20:27:37,774 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\GradientBoost
+2026-09-25 20:27:37,965 | INFO | GradientBoost: existing trials=10, new trials=990
+2026-09-25 20:27:37,966 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-25 22:12:25,290 | INFO | Optuna trial states for GradientBoost: {'COMPLETE': 1000}
+2026-09-25 22:12:25,295 | INFO | Best Optuna objective for GradientBoost: 0.781869
+2026-09-25 22:12:25,296 | INFO | Best parameters: {'n_estimators': 571, 'learning_rate': 0.010747740529959452, 'max_depth': 10, 'min_samples_split': 8, 'min_samples_leaf': 10, 'subsample': 0.9542597370032389, 'max_features': 'sqrt'}
+2026-09-25 22:12:32,363 | INFO | Re-evaluated GradientBoost_Optuna: Group-CV R2=0.781869
+2026-09-25 22:12:32,374 | INFO | 
+2026-09-25 22:12:32,374 | INFO | ==========================================================================================
+2026-09-25 22:12:32,374 | INFO | OPTUNA MODEL: XGBoost
+2026-09-25 22:12:32,376 | INFO | ==========================================================================================
+2026-09-25 22:12:32,376 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\XGBoost
+2026-09-25 22:12:32,424 | INFO | XGBoost: existing trials=10, new trials=990
+2026-09-25 22:12:32,425 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-25 22:25:30,702 | INFO | Optuna trial states for XGBoost: {'COMPLETE': 1000}
+2026-09-25 22:25:30,707 | INFO | Best Optuna objective for XGBoost: 0.781815
+2026-09-25 22:25:30,707 | INFO | Best parameters: {'n_estimators': 648, 'max_depth': 12, 'learning_rate': 0.029719467383302292, 'min_child_weight': 9, 'subsample': 0.854992094988762, 'colsample_bytree': 0.6319046199130954, 'gamma': 0.0008781221093379032, 'reg_alpha': 1.5304179018169784e-07, 'reg_lambda': 4.0091175797220883e-07}
+2026-09-25 22:25:32,877 | INFO | Re-evaluated XGBoost_Optuna: Group-CV R2=0.781815
+2026-09-25 22:25:32,879 | INFO | 
+2026-09-25 22:25:32,880 | INFO | ==========================================================================================
+2026-09-25 22:25:32,881 | INFO | OPTUNA MODEL: LightGBM
+2026-09-25 22:25:32,881 | INFO | ==========================================================================================
+2026-09-25 22:25:32,882 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\LightGBM
+2026-09-25 22:25:32,924 | INFO | LightGBM: existing trials=10, new trials=990
+2026-09-25 22:25:32,924 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-25 23:08:32,731 | INFO | Optuna trial states for LightGBM: {'COMPLETE': 1000}
+2026-09-25 23:08:32,736 | INFO | Best Optuna objective for LightGBM: 0.776057
+2026-09-25 23:08:32,737 | INFO | Best parameters: {'n_estimators': 397, 'learning_rate': 0.017057746256997422, 'num_leaves': 69, 'max_depth': 6, 'min_child_samples': 13, 'subsample': 0.7944795403982946, 'colsample_bytree': 0.6212271541829595, 'reg_alpha': 1.3764587049008845e-06, 'reg_lambda': 0.5874385549873675}
+2026-09-25 23:08:34,983 | INFO | Re-evaluated LightGBM_Optuna: Group-CV R2=0.776057
+2026-09-25 23:08:34,985 | INFO | 
+2026-09-25 23:08:34,986 | INFO | ==========================================================================================
+2026-09-25 23:08:34,986 | INFO | OPTUNA MODEL: CatBoost
+2026-09-25 23:08:34,987 | INFO | ==========================================================================================
+2026-09-25 23:08:34,987 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\CatBoost
+2026-09-25 23:08:35,028 | INFO | CatBoost: existing trials=10, new trials=990
+2026-09-25 23:08:35,028 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-26 05:11:59,967 | INFO | Optuna trial states for CatBoost: {'COMPLETE': 1000}
+2026-09-26 05:11:59,971 | INFO | Best Optuna objective for CatBoost: 0.792814
+2026-09-26 05:11:59,971 | INFO | Best parameters: {'iterations': 486, 'depth': 10, 'learning_rate': 0.02960929581346208, 'l2_leaf_reg': 0.1249003713165392, 'random_strength': 9.679113166392444, 'bagging_temperature': 3.7355017882561574}
+2026-09-26 05:12:25,823 | INFO | Re-evaluated CatBoost_Optuna: Group-CV R2=0.792814
+2026-09-26 05:12:25,823 | INFO | 
+2026-09-26 05:12:25,823 | INFO | ==========================================================================================
+2026-09-26 05:12:25,823 | INFO | OPTUNA MODEL: HistGradientBoosting
+2026-09-26 05:12:25,823 | INFO | ==========================================================================================
+2026-09-26 05:12:25,823 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\HistGradientBoosting
+2026-09-26 05:12:25,885 | INFO | HistGradientBoosting: existing trials=10, new trials=990
+2026-09-26 05:12:25,887 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-26 06:06:45,826 | INFO | Optuna trial states for HistGradientBoosting: {'COMPLETE': 1000}
+2026-09-26 06:06:45,832 | INFO | Best Optuna objective for HistGradientBoosting: 0.761163
+2026-09-26 06:06:45,832 | INFO | Best parameters: {'max_iter': 540, 'learning_rate': 0.00824842751473054, 'max_leaf_nodes': 30, 'max_depth': 11, 'min_samples_leaf': 36, 'l2_regularization': 5.159370752897872e-08}
+2026-09-26 06:06:50,789 | INFO | Re-evaluated HistGradientBoosting_Optuna: Group-CV R2=0.761163
+2026-09-26 06:06:50,828 | INFO | Final model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\04_Final_Model
+2026-09-26 06:06:50,829 | INFO | Final model label: ExtraTrees_Optuna
+2026-09-26 06:06:50,829 | INFO | Final estimator: ExtraTrees
+2026-09-26 06:06:50,829 | INFO | Final parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-09-26 06:06:51,085 | INFO | Final model saved: FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\04_Final_Model\FINAL_BEST_MODEL.pkl
+2026-09-26 06:06:51,089 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\05_SHAP
+2026-09-26 06:06:51,091 | INFO | 
+2026-09-26 06:06:51,091 | INFO | ====================================================================================================
+2026-09-26 06:06:51,091 | INFO | STARTING SHAP ANALYSIS
+2026-09-26 06:06:51,092 | INFO | ====================================================================================================
+2026-09-26 06:06:51,092 | INFO | Model: ExtraTrees_Optuna
+2026-09-26 06:06:51,092 | INFO | Model-training rows: 3,810
+2026-09-26 06:06:51,094 | INFO | SHAP explanation rows: 3,810
+2026-09-26 06:06:51,094 | INFO | SHAP_MAX_SAMPLES: None
+2026-09-26 06:06:51,094 | INFO | SHAP sample mode: ALL_DATA
+2026-09-26 06:06:51,095 | INFO | SHAP batch size: 200
+2026-09-26 06:06:51,095 | INFO | SHAP feature perturbation: tree_path_dependent
+2026-09-26 06:06:51,096 | INFO | SHAP check_additivity: False
+2026-09-26 06:06:51,187 | INFO | Fitting final model on ALL selected data...
+2026-09-26 06:06:51,383 | INFO | Final model fitting completed.
+2026-09-26 06:06:51,389 | INFO | Creating TreeExplainer...
+2026-09-26 06:06:51,415 | INFO | TreeExplainer created successfully.
+2026-09-26 06:06:51,422 | INFO | SHAP configuration changed; invalidating old SHAP checkpoints.
+2026-09-26 06:06:51,423 | INFO | Calculating SHAP batch 1/20 (0:200; 200 samples)...
+2026-09-26 06:07:02,738 | INFO | SHAP batch 1/20 completed in 11.31 s | progress 200/3,810 (5.2%) | rate 17.17 samples/s | ETA 3.5 min
+2026-09-26 06:07:02,739 | INFO | Calculating SHAP batch 2/20 (200:400; 200 samples)...
+2026-09-26 06:07:14,543 | INFO | SHAP batch 2/20 completed in 11.80 s | progress 400/3,810 (10.5%) | rate 17.06 samples/s | ETA 3.3 min
+2026-09-26 06:07:14,544 | INFO | Calculating SHAP batch 3/20 (400:600; 200 samples)...
+2026-09-26 06:07:25,794 | INFO | SHAP batch 3/20 completed in 11.25 s | progress 600/3,810 (15.7%) | rate 17.29 samples/s | ETA 3.1 min
+2026-09-26 06:07:25,795 | INFO | Calculating SHAP batch 4/20 (600:800; 200 samples)...
+2026-09-26 06:07:36,833 | INFO | SHAP batch 4/20 completed in 11.04 s | progress 800/3,810 (21.0%) | rate 17.49 samples/s | ETA 2.9 min
+2026-09-26 06:07:36,833 | INFO | Calculating SHAP batch 5/20 (800:1,000; 200 samples)...
+2026-09-26 06:07:47,974 | INFO | SHAP batch 5/20 completed in 11.14 s | progress 1,000/3,810 (26.2%) | rate 17.58 samples/s | ETA 2.7 min
+2026-09-26 06:07:47,974 | INFO | Calculating SHAP batch 6/20 (1,000:1,200; 200 samples)...
+2026-09-26 06:07:59,402 | INFO | SHAP batch 6/20 completed in 11.43 s | progress 1,200/3,810 (31.5%) | rate 17.57 samples/s | ETA 2.5 min
+2026-09-26 06:07:59,402 | INFO | Calculating SHAP batch 7/20 (1,200:1,400; 200 samples)...
+2026-09-26 06:08:10,507 | INFO | SHAP batch 7/20 completed in 11.10 s | progress 1,400/3,810 (36.7%) | rate 17.63 samples/s | ETA 2.3 min
+2026-09-26 06:08:10,520 | INFO | Calculating SHAP batch 8/20 (1,400:1,600; 200 samples)...
+2026-09-26 06:08:21,860 | INFO | SHAP batch 8/20 completed in 11.34 s | progress 1,600/3,810 (42.0%) | rate 17.63 samples/s | ETA 2.1 min
+2026-09-26 06:08:21,860 | INFO | Calculating SHAP batch 9/20 (1,600:1,800; 200 samples)...
+2026-09-26 06:08:32,859 | INFO | SHAP batch 9/20 completed in 11.00 s | progress 1,800/3,810 (47.2%) | rate 17.69 samples/s | ETA 1.9 min
+2026-09-26 06:08:32,861 | INFO | Calculating SHAP batch 10/20 (1,800:2,000; 200 samples)...
+2026-09-26 06:08:44,119 | INFO | SHAP batch 10/20 completed in 11.26 s | progress 2,000/3,810 (52.5%) | rate 17.69 samples/s | ETA 1.7 min
+2026-09-26 06:08:44,119 | INFO | Calculating SHAP batch 11/20 (2,000:2,200; 200 samples)...
+2026-09-26 06:08:55,429 | INFO | SHAP batch 11/20 completed in 11.31 s | progress 2,200/3,810 (57.7%) | rate 17.69 samples/s | ETA 1.5 min
+2026-09-26 06:08:55,429 | INFO | Calculating SHAP batch 12/20 (2,200:2,400; 200 samples)...
+2026-09-26 06:09:06,787 | INFO | SHAP batch 12/20 completed in 11.36 s | progress 2,400/3,810 (63.0%) | rate 17.69 samples/s | ETA 1.3 min
+2026-09-26 06:09:06,787 | INFO | Calculating SHAP batch 13/20 (2,400:2,600; 200 samples)...
+2026-09-26 06:09:18,294 | INFO | SHAP batch 13/20 completed in 11.51 s | progress 2,600/3,810 (68.2%) | rate 17.66 samples/s | ETA 1.1 min
+2026-09-26 06:09:18,294 | INFO | Calculating SHAP batch 14/20 (2,600:2,800; 200 samples)...
+2026-09-26 06:09:29,824 | INFO | SHAP batch 14/20 completed in 11.53 s | progress 2,800/3,810 (73.5%) | rate 17.64 samples/s | ETA 1.0 min
+2026-09-26 06:09:29,824 | INFO | Calculating SHAP batch 15/20 (2,800:3,000; 200 samples)...
+2026-09-26 06:09:41,491 | INFO | SHAP batch 15/20 completed in 11.67 s | progress 3,000/3,810 (78.7%) | rate 17.61 samples/s | ETA 0.8 min
+2026-09-26 06:09:41,491 | INFO | Calculating SHAP batch 16/20 (3,000:3,200; 200 samples)...
+2026-09-26 06:09:53,277 | INFO | SHAP batch 16/20 completed in 11.79 s | progress 3,200/3,810 (84.0%) | rate 17.56 samples/s | ETA 0.6 min
+2026-09-26 06:09:53,277 | INFO | Calculating SHAP batch 17/20 (3,200:3,400; 200 samples)...
+2026-09-26 06:10:04,439 | INFO | SHAP batch 17/20 completed in 11.16 s | progress 3,400/3,810 (89.2%) | rate 17.58 samples/s | ETA 0.4 min
+2026-09-26 06:10:04,439 | INFO | Calculating SHAP batch 18/20 (3,400:3,600; 200 samples)...
+2026-09-26 06:10:15,464 | INFO | SHAP batch 18/20 completed in 11.02 s | progress 3,600/3,810 (94.5%) | rate 17.61 samples/s | ETA 0.2 min
+2026-09-26 06:10:15,465 | INFO | Calculating SHAP batch 19/20 (3,600:3,800; 200 samples)...
+2026-09-26 06:10:26,602 | INFO | SHAP batch 19/20 completed in 11.14 s | progress 3,800/3,810 (99.7%) | rate 17.63 samples/s | ETA 0.0 min
+2026-09-26 06:10:26,602 | INFO | Calculating SHAP batch 20/20 (3,800:3,810; 10 samples)...
+2026-09-26 06:10:27,192 | INFO | SHAP batch 20/20 completed in 0.59 s | progress 3,810/3,810 (100.0%) | rate 17.63 samples/s | ETA 0.0 min
+2026-09-26 06:10:27,193 | INFO | SHAP matrix shape: (3810, 8)
+2026-09-26 06:10:27,231 | INFO | SHAP additivity diagnostic on first 50 SHAP rows: max error = 1.106754e-15
+2026-09-26 06:10:32,118 | INFO | SHAP COMPLETED in 221.03 seconds (3.68 minutes)
+2026-09-26 06:10:32,118 | INFO | SHAP matrix exported: 3,810 rows × 8 features
+2026-09-26 06:10:32,120 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\05_SHAP
+2026-09-26 06:10:32,144 | INFO | 
+2026-09-26 06:10:32,144 | INFO | ====================================================================================================
+2026-09-26 06:10:32,144 | INFO | FINISHED: Figure of Merit zT
+2026-09-26 06:10:32,146 | INFO | FINAL MODEL: ExtraTrees_Optuna
+2026-09-26 06:10:32,146 | INFO | FINAL GROUP-CV R2: 0.802664
+2026-09-26 06:10:32,147 | INFO | ====================================================================================================
+2026-09-27 10:36:05,567 | INFO | 
+2026-09-27 10:36:05,576 | INFO | ####################################################################################################
+2026-09-27 10:36:05,576 | INFO | STARTING PIPELINE FOR: Figure of Merit zT
+2026-09-27 10:36:05,578 | INFO | ####################################################################################################
+2026-09-27 10:36:05,595 | INFO | Available sheets: ['seebeck', 'sigma', 'kappa', 'zT']
+2026-09-27 10:36:06,366 | INFO | Rows loaded: 3,863
+2026-09-27 10:36:06,366 | INFO | Columns loaded: 29
+2026-09-27 10:36:06,366 | INFO | Composition column: composition
+2026-09-27 10:36:06,366 | INFO | Target column: zT
+2026-09-27 10:36:06,384 | INFO | Removed missing target rows: 0
+2026-09-27 10:36:06,386 | INFO | Applied target bounds [0.0, 0.5]; removed 53 rows.
+2026-09-27 10:36:06,436 | INFO | Removed invalid compositions: 0
+2026-09-27 10:36:06,444 | INFO | Removed exact duplicate rows: 0
+2026-09-27 10:36:06,444 | INFO | Final usable rows: 3,810
+2026-09-27 10:36:06,444 | INFO | Unique compositions: 346
+2026-09-27 10:36:07,541 | INFO | Raw numeric features: 23
+2026-09-27 10:36:07,663 | INFO | Correlation filtering: 23 input descriptors -> 16 retained representatives; 7 removed.
+2026-09-27 10:36:07,665 | INFO | No correlated group is removed wholesale: one representative is retained.
+2026-09-27 10:36:07,667 | INFO | Running Group-RFECV on 16 features (evaluating exactly 1–16 features)...
+2026-09-27 10:36:44,634 | INFO | RFECV absolute maximum: 7 features (R²=0.794964).
+2026-09-27 10:36:44,634 | INFO | RFE stable onset: 6 features; selected 8 features after adding 2 feature(s) inside the stable region (requested buffer=2).
+2026-09-27 10:36:44,634 | INFO | Only one optimization point/line is used for the RFE plot: the stable optimum.
+2026-09-27 10:36:45,860 | INFO | 
+2026-09-27 10:36:45,861 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:45,861 | INFO | DEFAULT MODEL: RandomForest
+2026-09-27 10:36:45,861 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:45,863 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\RandomForest
+2026-09-27 10:36:50,256 | INFO | RandomForest: R2=0.750189
+2026-09-27 10:36:50,256 | INFO | 
+2026-09-27 10:36:50,256 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:50,256 | INFO | DEFAULT MODEL: ExtraTrees
+2026-09-27 10:36:50,256 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:50,256 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\ExtraTrees
+2026-09-27 10:36:53,541 | INFO | ExtraTrees: R2=0.795770
+2026-09-27 10:36:53,543 | INFO | 
+2026-09-27 10:36:53,543 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:53,543 | INFO | DEFAULT MODEL: GradientBoost
+2026-09-27 10:36:53,545 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:53,545 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\GradientBoost
+2026-09-27 10:36:57,605 | INFO | GradientBoost: R2=0.728688
+2026-09-27 10:36:57,605 | INFO | 
+2026-09-27 10:36:57,605 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:57,605 | INFO | DEFAULT MODEL: AdaBoostRegressor
+2026-09-27 10:36:57,607 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:57,607 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\AdaBoostRegressor
+2026-09-27 10:36:59,457 | INFO | AdaBoostRegressor: R2=0.618050
+2026-09-27 10:36:59,464 | INFO | 
+2026-09-27 10:36:59,464 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:59,464 | INFO | DEFAULT MODEL: XGBoost
+2026-09-27 10:36:59,464 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:36:59,464 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\XGBoost
+2026-09-27 10:37:01,440 | INFO | XGBoost: R2=0.749519
+2026-09-27 10:37:01,440 | INFO | 
+2026-09-27 10:37:01,440 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:37:01,442 | INFO | DEFAULT MODEL: LightGBM
+2026-09-27 10:37:01,442 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:37:01,442 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\LightGBM
+2026-09-27 10:37:04,142 | INFO | LightGBM: R2=0.749064
+2026-09-27 10:37:04,142 | INFO | 
+2026-09-27 10:37:04,144 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:37:04,144 | INFO | DEFAULT MODEL: CatBoost
+2026-09-27 10:37:04,144 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:37:04,146 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\CatBoost
+2026-09-27 10:37:07,489 | INFO | CatBoost: R2=0.766642
+2026-09-27 10:37:07,489 | INFO | 
+2026-09-27 10:37:07,491 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:37:07,491 | INFO | DEFAULT MODEL: HistGradientBoosting
+2026-09-27 10:37:07,491 | INFO | ------------------------------------------------------------------------------------------
+2026-09-27 10:37:07,492 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\02_Default_Models\HistGradientBoosting
+2026-09-27 10:37:10,738 | INFO | HistGradientBoosting: R2=0.751592
+2026-09-27 10:37:10,766 | INFO | 
+2026-09-27 10:37:10,766 | INFO | ==========================================================================================
+2026-09-27 10:37:10,768 | INFO | OPTUNA MODEL: AdaBoostRegressor
+2026-09-27 10:37:10,768 | INFO | ==========================================================================================
+2026-09-27 10:37:10,770 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\AdaBoostRegressor
+2026-09-27 10:37:10,905 | INFO | AdaBoostRegressor: existing trials=0, new trials=1000
+2026-09-27 10:37:10,905 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:58:15,177 | INFO | Optuna trial states for AdaBoostRegressor: {'COMPLETE': 1000}
+2026-09-27 14:58:15,177 | INFO | Best Optuna objective for AdaBoostRegressor: 0.786247
+2026-09-27 14:58:15,194 | INFO | Best parameters: {'n_estimators': 558, 'learning_rate': 0.08481342961987534, 'loss': 'linear', 'max_depth': 9, 'min_samples_split': 2, 'min_samples_leaf': 1}
+2026-09-27 14:58:31,789 | INFO | Re-evaluated AdaBoostRegressor_Optuna: Group-CV R2=0.786247
+2026-09-27 14:58:31,802 | INFO | 
+2026-09-27 14:58:31,802 | INFO | ==========================================================================================
+2026-09-27 14:58:31,802 | INFO | OPTUNA MODEL: RandomForest
+2026-09-27 14:58:31,802 | INFO | ==========================================================================================
+2026-09-27 14:58:31,802 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\RandomForest
+2026-09-27 14:58:32,185 | INFO | RandomForest: existing trials=1000, new trials=0
+2026-09-27 14:58:32,185 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:58:32,312 | INFO | Optuna trial states for RandomForest: {'COMPLETE': 1000}
+2026-09-27 14:58:32,312 | INFO | Best Optuna objective for RandomForest: 0.778913
+2026-09-27 14:58:32,312 | INFO | Best parameters: {'n_estimators': 262, 'max_depth': 29, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_features': 'log2', 'bootstrap': True}
+2026-09-27 14:58:34,492 | INFO | Re-evaluated RandomForest_Optuna: Group-CV R2=0.778913
+2026-09-27 14:58:34,492 | INFO | 
+2026-09-27 14:58:34,492 | INFO | ==========================================================================================
+2026-09-27 14:58:34,502 | INFO | OPTUNA MODEL: ExtraTrees
+2026-09-27 14:58:34,502 | INFO | ==========================================================================================
+2026-09-27 14:58:34,502 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\ExtraTrees
+2026-09-27 14:58:34,875 | INFO | ExtraTrees: existing trials=1000, new trials=0
+2026-09-27 14:58:34,875 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:58:34,994 | INFO | Optuna trial states for ExtraTrees: {'COMPLETE': 1000}
+2026-09-27 14:58:35,005 | INFO | Best Optuna objective for ExtraTrees: 0.802664
+2026-09-27 14:58:35,007 | INFO | Best parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-09-27 14:58:36,843 | INFO | Re-evaluated ExtraTrees_Optuna: Group-CV R2=0.802664
+2026-09-27 14:58:36,843 | INFO | 
+2026-09-27 14:58:36,845 | INFO | ==========================================================================================
+2026-09-27 14:58:36,845 | INFO | OPTUNA MODEL: GradientBoost
+2026-09-27 14:58:36,845 | INFO | ==========================================================================================
+2026-09-27 14:58:36,845 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\GradientBoost
+2026-09-27 14:58:37,331 | INFO | GradientBoost: existing trials=1000, new trials=0
+2026-09-27 14:58:37,331 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:58:37,451 | INFO | Optuna trial states for GradientBoost: {'COMPLETE': 1000}
+2026-09-27 14:58:37,467 | INFO | Best Optuna objective for GradientBoost: 0.781869
+2026-09-27 14:58:37,467 | INFO | Best parameters: {'n_estimators': 571, 'learning_rate': 0.010747740529959452, 'max_depth': 10, 'min_samples_split': 8, 'min_samples_leaf': 10, 'subsample': 0.9542597370032389, 'max_features': 'sqrt'}
+2026-09-27 14:58:44,369 | INFO | Re-evaluated GradientBoost_Optuna: Group-CV R2=0.781869
+2026-09-27 14:58:44,374 | INFO | 
+2026-09-27 14:58:44,374 | INFO | ==========================================================================================
+2026-09-27 14:58:44,374 | INFO | OPTUNA MODEL: XGBoost
+2026-09-27 14:58:44,374 | INFO | ==========================================================================================
+2026-09-27 14:58:44,374 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\XGBoost
+2026-09-27 14:58:44,929 | INFO | XGBoost: existing trials=1000, new trials=0
+2026-09-27 14:58:44,929 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:58:45,097 | INFO | Optuna trial states for XGBoost: {'COMPLETE': 1000}
+2026-09-27 14:58:45,107 | INFO | Best Optuna objective for XGBoost: 0.781815
+2026-09-27 14:58:45,107 | INFO | Best parameters: {'n_estimators': 648, 'max_depth': 12, 'learning_rate': 0.029719467383302292, 'min_child_weight': 9, 'subsample': 0.854992094988762, 'colsample_bytree': 0.6319046199130954, 'gamma': 0.0008781221093379032, 'reg_alpha': 1.5304179018169784e-07, 'reg_lambda': 4.0091175797220883e-07}
+2026-09-27 14:58:47,030 | INFO | Re-evaluated XGBoost_Optuna: Group-CV R2=0.781815
+2026-09-27 14:58:47,030 | INFO | 
+2026-09-27 14:58:47,030 | INFO | ==========================================================================================
+2026-09-27 14:58:47,030 | INFO | OPTUNA MODEL: LightGBM
+2026-09-27 14:58:47,030 | INFO | ==========================================================================================
+2026-09-27 14:58:47,030 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\LightGBM
+2026-09-27 14:58:47,580 | INFO | LightGBM: existing trials=1000, new trials=0
+2026-09-27 14:58:47,580 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:58:47,754 | INFO | Optuna trial states for LightGBM: {'COMPLETE': 1000}
+2026-09-27 14:58:47,763 | INFO | Best Optuna objective for LightGBM: 0.776057
+2026-09-27 14:58:47,763 | INFO | Best parameters: {'n_estimators': 397, 'learning_rate': 0.017057746256997422, 'num_leaves': 69, 'max_depth': 6, 'min_child_samples': 13, 'subsample': 0.7944795403982946, 'colsample_bytree': 0.6212271541829595, 'reg_alpha': 1.3764587049008845e-06, 'reg_lambda': 0.5874385549873675}
+2026-09-27 14:58:49,734 | INFO | Re-evaluated LightGBM_Optuna: Group-CV R2=0.776057
+2026-09-27 14:58:49,734 | INFO | 
+2026-09-27 14:58:49,738 | INFO | ==========================================================================================
+2026-09-27 14:58:49,738 | INFO | OPTUNA MODEL: CatBoost
+2026-09-27 14:58:49,738 | INFO | ==========================================================================================
+2026-09-27 14:58:49,740 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\CatBoost
+2026-09-27 14:58:50,113 | INFO | CatBoost: existing trials=1000, new trials=0
+2026-09-27 14:58:50,113 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:58:50,229 | INFO | Optuna trial states for CatBoost: {'COMPLETE': 1000}
+2026-09-27 14:58:50,234 | INFO | Best Optuna objective for CatBoost: 0.792814
+2026-09-27 14:58:50,234 | INFO | Best parameters: {'iterations': 486, 'depth': 10, 'learning_rate': 0.02960929581346208, 'l2_leaf_reg': 0.1249003713165392, 'random_strength': 9.679113166392444, 'bagging_temperature': 3.7355017882561574}
+2026-09-27 14:59:18,010 | INFO | Re-evaluated CatBoost_Optuna: Group-CV R2=0.792814
+2026-09-27 14:59:18,010 | INFO | 
+2026-09-27 14:59:18,010 | INFO | ==========================================================================================
+2026-09-27 14:59:18,010 | INFO | OPTUNA MODEL: HistGradientBoosting
+2026-09-27 14:59:18,010 | INFO | ==========================================================================================
+2026-09-27 14:59:18,010 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\03_Optuna\HistGradientBoosting
+2026-09-27 14:59:18,386 | INFO | HistGradientBoosting: existing trials=1000, new trials=0
+2026-09-27 14:59:18,386 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-09-27 14:59:18,588 | INFO | Optuna trial states for HistGradientBoosting: {'COMPLETE': 1000}
+2026-09-27 14:59:18,608 | INFO | Best Optuna objective for HistGradientBoosting: 0.761163
+2026-09-27 14:59:18,608 | INFO | Best parameters: {'max_iter': 540, 'learning_rate': 0.00824842751473054, 'max_leaf_nodes': 30, 'max_depth': 11, 'min_samples_leaf': 36, 'l2_regularization': 5.159370752897872e-08}
+2026-09-27 14:59:23,131 | INFO | Re-evaluated HistGradientBoosting_Optuna: Group-CV R2=0.761163
+2026-09-27 14:59:23,170 | INFO | Final model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\04_Final_Model
+2026-09-27 14:59:23,171 | INFO | Final model label: ExtraTrees_Optuna
+2026-09-27 14:59:23,172 | INFO | Final estimator: ExtraTrees
+2026-09-27 14:59:23,172 | INFO | Final parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-09-27 14:59:23,441 | INFO | Final model saved: FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\04_Final_Model\FINAL_BEST_MODEL.pkl
+2026-09-27 14:59:23,442 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\05_SHAP
+2026-09-27 14:59:23,442 | INFO | 
+2026-09-27 14:59:23,442 | INFO | ====================================================================================================
+2026-09-27 14:59:23,442 | INFO | STARTING SHAP ANALYSIS
+2026-09-27 14:59:23,442 | INFO | ====================================================================================================
+2026-09-27 14:59:23,442 | INFO | Model: ExtraTrees_Optuna
+2026-09-27 14:59:23,442 | INFO | Model-training rows: 3,810
+2026-09-27 14:59:23,442 | INFO | SHAP explanation rows: 3,810
+2026-09-27 14:59:23,442 | INFO | SHAP_MAX_SAMPLES: None
+2026-09-27 14:59:23,442 | INFO | SHAP sample mode: ALL_DATA
+2026-09-27 14:59:23,442 | INFO | SHAP batch size: 200
+2026-09-27 14:59:23,442 | INFO | SHAP feature perturbation: tree_path_dependent
+2026-09-27 14:59:23,442 | INFO | SHAP check_additivity: False
+2026-09-27 14:59:23,537 | INFO | Fitting final model on ALL selected data...
+2026-09-27 14:59:23,762 | INFO | Final model fitting completed.
+2026-09-27 14:59:23,770 | INFO | Creating TreeExplainer...
+2026-09-27 14:59:23,799 | INFO | TreeExplainer created successfully.
+2026-09-27 14:59:23,813 | INFO | SHAP batch 1/20 loaded from checkpoint (0:200)
+2026-09-27 14:59:23,820 | INFO | SHAP batch 2/20 loaded from checkpoint (200:400)
+2026-09-27 14:59:23,827 | INFO | SHAP batch 3/20 loaded from checkpoint (400:600)
+2026-09-27 14:59:23,834 | INFO | SHAP batch 4/20 loaded from checkpoint (600:800)
+2026-09-27 14:59:23,842 | INFO | SHAP batch 5/20 loaded from checkpoint (800:1,000)
+2026-09-27 14:59:23,850 | INFO | SHAP batch 6/20 loaded from checkpoint (1,000:1,200)
+2026-09-27 14:59:23,862 | INFO | SHAP batch 7/20 loaded from checkpoint (1,200:1,400)
+2026-09-27 14:59:23,869 | INFO | SHAP batch 8/20 loaded from checkpoint (1,400:1,600)
+2026-09-27 14:59:23,876 | INFO | SHAP batch 9/20 loaded from checkpoint (1,600:1,800)
+2026-09-27 14:59:23,883 | INFO | SHAP batch 10/20 loaded from checkpoint (1,800:2,000)
+2026-09-27 14:59:23,889 | INFO | SHAP batch 11/20 loaded from checkpoint (2,000:2,200)
+2026-09-27 14:59:23,896 | INFO | SHAP batch 12/20 loaded from checkpoint (2,200:2,400)
+2026-09-27 14:59:23,903 | INFO | SHAP batch 13/20 loaded from checkpoint (2,400:2,600)
+2026-09-27 14:59:23,911 | INFO | SHAP batch 14/20 loaded from checkpoint (2,600:2,800)
+2026-09-27 14:59:23,917 | INFO | SHAP batch 15/20 loaded from checkpoint (2,800:3,000)
+2026-09-27 14:59:23,927 | INFO | SHAP batch 16/20 loaded from checkpoint (3,000:3,200)
+2026-09-27 14:59:23,937 | INFO | SHAP batch 17/20 loaded from checkpoint (3,200:3,400)
+2026-09-27 14:59:23,942 | INFO | SHAP batch 18/20 loaded from checkpoint (3,400:3,600)
+2026-09-27 14:59:23,949 | INFO | SHAP batch 19/20 loaded from checkpoint (3,600:3,800)
+2026-09-27 14:59:23,957 | INFO | SHAP batch 20/20 loaded from checkpoint (3,800:3,810)
+2026-09-27 14:59:23,958 | INFO | SHAP matrix shape: (3810, 8)
+2026-09-27 14:59:23,996 | INFO | SHAP additivity diagnostic on first 50 SHAP rows: max error = 1.108488e-15
+2026-09-27 14:59:29,376 | INFO | SHAP COMPLETED in 5.93 seconds (0.10 minutes)
+2026-09-27 14:59:29,376 | INFO | SHAP matrix exported: 3,810 rows × 8 features
+2026-09-27 14:59:29,376 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final\Figure_of_Merit_zT\05_SHAP
+2026-09-27 14:59:29,400 | INFO | 
+2026-09-27 14:59:29,400 | INFO | ====================================================================================================
+2026-09-27 14:59:29,400 | INFO | FINISHED: Figure of Merit zT
+2026-09-27 14:59:29,413 | INFO | FINAL MODEL: ExtraTrees_Optuna
+2026-09-27 14:59:29,413 | INFO | FINAL GROUP-CV R2: 0.802664
+2026-09-27 14:59:29,413 | INFO | ====================================================================================================
+2026-10-11 19:28:43,870 | INFO | 
+2026-10-11 19:28:43,870 | INFO | ####################################################################################################
+2026-10-11 19:28:43,871 | INFO | STARTING PIPELINE FOR: Figure of Merit zT
+2026-10-11 19:28:43,871 | INFO | ####################################################################################################
+2026-10-11 19:28:43,897 | INFO | Available sheets: ['seebeck', 'sigma', 'kappa', 'zT']
+2026-10-11 19:28:44,753 | INFO | Rows loaded: 3,863
+2026-10-11 19:28:44,755 | INFO | Columns loaded: 29
+2026-10-11 19:28:44,755 | INFO | Composition column: composition
+2026-10-11 19:28:44,756 | INFO | Target column: zT
+2026-10-11 19:28:44,759 | INFO | Removed missing target rows: 0
+2026-10-11 19:28:44,761 | INFO | Applied target bounds [0.0, 0.5]; removed 53 rows.
+2026-10-11 19:28:44,832 | INFO | Removed invalid compositions: 0
+2026-10-11 19:28:44,841 | INFO | Removed exact duplicate rows: 0
+2026-10-11 19:28:44,842 | INFO | Final usable rows: 3,810
+2026-10-11 19:28:44,843 | INFO | Unique compositions: 346
+2026-10-11 19:28:46,112 | INFO | Raw numeric features: 23
+2026-10-11 19:28:46,229 | INFO | Correlation filtering: 23 input descriptors -> 16 retained representatives; 7 removed.
+2026-10-11 19:28:46,229 | INFO | No correlated group is removed wholesale: one representative is retained.
+2026-10-11 19:28:46,232 | INFO | Running Group-RFECV on 16 features (evaluating exactly 1–16 features)...
+2026-10-11 19:29:24,885 | INFO | RFECV absolute maximum: 7 features (R²=0.793781).
+2026-10-11 19:29:24,888 | INFO | RFE stable onset: 6 features; selected 8 features after adding 2 feature(s) inside the stable region (requested buffer=2).
+2026-10-11 19:29:24,888 | INFO | Only one optimization point/line is used for the RFE plot: the stable optimum.
+2026-10-11 19:29:26,285 | INFO | 
+2026-10-11 19:29:26,285 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:26,285 | INFO | DEFAULT MODEL: RandomForest
+2026-10-11 19:29:26,285 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:26,285 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\RandomForest
+2026-10-11 19:29:31,019 | INFO | RandomForest: R2=0.735988
+2026-10-11 19:29:31,021 | INFO | 
+2026-10-11 19:29:31,021 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:31,022 | INFO | DEFAULT MODEL: ExtraTrees
+2026-10-11 19:29:31,022 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:31,022 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\ExtraTrees
+2026-10-11 19:29:34,415 | INFO | ExtraTrees: R2=0.791646
+2026-10-11 19:29:34,415 | INFO | 
+2026-10-11 19:29:34,415 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:34,415 | INFO | DEFAULT MODEL: GradientBoost
+2026-10-11 19:29:34,415 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:34,421 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\GradientBoost
+2026-10-11 19:29:38,981 | INFO | GradientBoost: R2=0.725146
+2026-10-11 19:29:38,983 | INFO | 
+2026-10-11 19:29:38,983 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:38,985 | INFO | DEFAULT MODEL: AdaBoostRegressor
+2026-10-11 19:29:38,985 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:38,985 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\AdaBoostRegressor
+2026-10-11 19:29:41,085 | INFO | AdaBoostRegressor: R2=0.624549
+2026-10-11 19:29:41,089 | INFO | 
+2026-10-11 19:29:41,089 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:41,089 | INFO | DEFAULT MODEL: XGBoost
+2026-10-11 19:29:41,089 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:41,089 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\XGBoost
+2026-10-11 19:29:43,216 | INFO | XGBoost: R2=0.745870
+2026-10-11 19:29:43,216 | INFO | 
+2026-10-11 19:29:43,216 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:43,225 | INFO | DEFAULT MODEL: LightGBM
+2026-10-11 19:29:43,225 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:43,227 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\LightGBM
+2026-10-11 19:29:45,833 | INFO | LightGBM: R2=0.745809
+2026-10-11 19:29:45,833 | INFO | 
+2026-10-11 19:29:45,835 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:45,835 | INFO | DEFAULT MODEL: CatBoost
+2026-10-11 19:29:45,835 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:45,835 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\CatBoost
+2026-10-11 19:29:49,230 | INFO | CatBoost: R2=0.763789
+2026-10-11 19:29:49,230 | INFO | 
+2026-10-11 19:29:49,235 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:49,235 | INFO | DEFAULT MODEL: HistGradientBoosting
+2026-10-11 19:29:49,235 | INFO | ------------------------------------------------------------------------------------------
+2026-10-11 19:29:49,235 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\02_Default_Models\HistGradientBoosting
+2026-10-11 19:29:52,361 | INFO | HistGradientBoosting: R2=0.745071
+2026-10-11 19:29:52,380 | INFO | 
+2026-10-11 19:29:52,382 | INFO | ==========================================================================================
+2026-10-11 19:29:52,382 | INFO | OPTUNA MODEL: AdaBoostRegressor
+2026-10-11 19:29:52,382 | INFO | ==========================================================================================
+2026-10-11 19:29:52,383 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\AdaBoostRegressor
+2026-10-11 19:29:52,890 | INFO | AdaBoostRegressor: existing trials=1000, new trials=0
+2026-10-11 19:29:52,890 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:29:53,025 | INFO | Optuna trial states for AdaBoostRegressor: {'COMPLETE': 1000}
+2026-10-11 19:29:53,032 | INFO | Best Optuna objective for AdaBoostRegressor: 0.786247
+2026-10-11 19:29:53,032 | INFO | Best parameters: {'n_estimators': 558, 'learning_rate': 0.08481342961987534, 'loss': 'linear', 'max_depth': 9, 'min_samples_split': 2, 'min_samples_leaf': 1}
+2026-10-11 19:30:11,811 | INFO | Re-evaluated AdaBoostRegressor_Optuna: Group-CV R2=0.770516
+2026-10-11 19:30:11,815 | INFO | 
+2026-10-11 19:30:11,815 | INFO | ==========================================================================================
+2026-10-11 19:30:11,815 | INFO | OPTUNA MODEL: RandomForest
+2026-10-11 19:30:11,815 | INFO | ==========================================================================================
+2026-10-11 19:30:11,817 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\RandomForest
+2026-10-11 19:30:12,286 | INFO | RandomForest: existing trials=1000, new trials=0
+2026-10-11 19:30:12,287 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:30:12,457 | INFO | Optuna trial states for RandomForest: {'COMPLETE': 1000}
+2026-10-11 19:30:12,465 | INFO | Best Optuna objective for RandomForest: 0.778913
+2026-10-11 19:30:12,466 | INFO | Best parameters: {'n_estimators': 262, 'max_depth': 29, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_features': 'log2', 'bootstrap': True}
+2026-10-11 19:30:14,976 | INFO | Re-evaluated RandomForest_Optuna: Group-CV R2=0.764097
+2026-10-11 19:30:14,977 | INFO | 
+2026-10-11 19:30:14,978 | INFO | ==========================================================================================
+2026-10-11 19:30:14,978 | INFO | OPTUNA MODEL: ExtraTrees
+2026-10-11 19:30:14,978 | INFO | ==========================================================================================
+2026-10-11 19:30:14,980 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\ExtraTrees
+2026-10-11 19:30:15,395 | INFO | ExtraTrees: existing trials=1000, new trials=0
+2026-10-11 19:30:15,396 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:30:15,517 | INFO | Optuna trial states for ExtraTrees: {'COMPLETE': 1000}
+2026-10-11 19:30:15,525 | INFO | Best Optuna objective for ExtraTrees: 0.802664
+2026-10-11 19:30:15,526 | INFO | Best parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-10-11 19:30:17,657 | INFO | Re-evaluated ExtraTrees_Optuna: Group-CV R2=0.797874
+2026-10-11 19:30:17,661 | INFO | 
+2026-10-11 19:30:17,661 | INFO | ==========================================================================================
+2026-10-11 19:30:17,661 | INFO | OPTUNA MODEL: GradientBoost
+2026-10-11 19:30:17,663 | INFO | ==========================================================================================
+2026-10-11 19:30:17,663 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\GradientBoost
+2026-10-11 19:30:18,096 | INFO | GradientBoost: existing trials=1000, new trials=0
+2026-10-11 19:30:18,096 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:30:18,235 | INFO | Optuna trial states for GradientBoost: {'COMPLETE': 1000}
+2026-10-11 19:30:18,248 | INFO | Best Optuna objective for GradientBoost: 0.781869
+2026-10-11 19:30:18,249 | INFO | Best parameters: {'n_estimators': 571, 'learning_rate': 0.010747740529959452, 'max_depth': 10, 'min_samples_split': 8, 'min_samples_leaf': 10, 'subsample': 0.9542597370032389, 'max_features': 'sqrt'}
+2026-10-11 19:30:26,056 | INFO | Re-evaluated GradientBoost_Optuna: Group-CV R2=0.764680
+2026-10-11 19:30:26,056 | INFO | 
+2026-10-11 19:30:26,056 | INFO | ==========================================================================================
+2026-10-11 19:30:26,056 | INFO | OPTUNA MODEL: XGBoost
+2026-10-11 19:30:26,056 | INFO | ==========================================================================================
+2026-10-11 19:30:26,056 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\XGBoost
+2026-10-11 19:30:26,195 | INFO | XGBoost: existing trials=1, new trials=999
+2026-10-11 19:30:26,195 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:43:54,275 | INFO | Optuna trial states for XGBoost: {'COMPLETE': 999}
+2026-10-11 19:43:54,280 | INFO | Best Optuna objective for XGBoost: 0.773747
+2026-10-11 19:43:54,280 | INFO | Best parameters: {'n_estimators': 501, 'max_depth': 5, 'learning_rate': 0.017993673358079762, 'min_child_weight': 3, 'subsample': 0.748179150998693, 'colsample_bytree': 0.8169449486377374, 'gamma': 0.0004357111841172785, 'reg_alpha': 1e-06, 'reg_lambda': 2.388349967888578}
+2026-10-11 19:43:56,255 | INFO | Re-evaluated XGBoost_Optuna: Group-CV R2=0.773747
+2026-10-11 19:43:56,255 | INFO | 
+2026-10-11 19:43:56,255 | INFO | ==========================================================================================
+2026-10-11 19:43:56,255 | INFO | OPTUNA MODEL: LightGBM
+2026-10-11 19:43:56,265 | INFO | ==========================================================================================
+2026-10-11 19:43:56,265 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\LightGBM
+2026-10-11 19:43:56,797 | INFO | LightGBM: existing trials=1000, new trials=0
+2026-10-11 19:43:56,798 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:43:57,082 | INFO | Optuna trial states for LightGBM: {'COMPLETE': 1000}
+2026-10-11 19:43:57,090 | INFO | Best Optuna objective for LightGBM: 0.776057
+2026-10-11 19:43:57,091 | INFO | Best parameters: {'n_estimators': 397, 'learning_rate': 0.017057746256997422, 'num_leaves': 69, 'max_depth': 6, 'min_child_samples': 13, 'subsample': 0.7944795403982946, 'colsample_bytree': 0.6212271541829595, 'reg_alpha': 1.3764587049008845e-06, 'reg_lambda': 0.5874385549873675}
+2026-10-11 19:43:59,615 | INFO | Re-evaluated LightGBM_Optuna: Group-CV R2=0.758518
+2026-10-11 19:43:59,615 | INFO | 
+2026-10-11 19:43:59,625 | INFO | ==========================================================================================
+2026-10-11 19:43:59,625 | INFO | OPTUNA MODEL: CatBoost
+2026-10-11 19:43:59,625 | INFO | ==========================================================================================
+2026-10-11 19:43:59,625 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\CatBoost
+2026-10-11 19:44:00,034 | INFO | CatBoost: existing trials=1000, new trials=0
+2026-10-11 19:44:00,035 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:44:00,178 | INFO | Optuna trial states for CatBoost: {'COMPLETE': 1000}
+2026-10-11 19:44:00,189 | INFO | Best Optuna objective for CatBoost: 0.792814
+2026-10-11 19:44:00,190 | INFO | Best parameters: {'iterations': 486, 'depth': 10, 'learning_rate': 0.02960929581346208, 'l2_leaf_reg': 0.1249003713165392, 'random_strength': 9.679113166392444, 'bagging_temperature': 3.7355017882561574}
+2026-10-11 19:44:26,811 | INFO | Re-evaluated CatBoost_Optuna: Group-CV R2=0.783698
+2026-10-11 19:44:26,811 | INFO | 
+2026-10-11 19:44:26,815 | INFO | ==========================================================================================
+2026-10-11 19:44:26,815 | INFO | OPTUNA MODEL: HistGradientBoosting
+2026-10-11 19:44:26,815 | INFO | ==========================================================================================
+2026-10-11 19:44:26,815 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\03_Optuna\HistGradientBoosting
+2026-10-11 19:44:27,245 | INFO | HistGradientBoosting: existing trials=1000, new trials=0
+2026-10-11 19:44:27,245 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-11 19:44:27,370 | INFO | Optuna trial states for HistGradientBoosting: {'COMPLETE': 1000}
+2026-10-11 19:44:27,380 | INFO | Best Optuna objective for HistGradientBoosting: 0.761163
+2026-10-11 19:44:27,380 | INFO | Best parameters: {'max_iter': 540, 'learning_rate': 0.00824842751473054, 'max_leaf_nodes': 30, 'max_depth': 11, 'min_samples_leaf': 36, 'l2_regularization': 5.159370752897872e-08}
+2026-10-11 19:44:33,545 | INFO | Re-evaluated HistGradientBoosting_Optuna: Group-CV R2=0.742783
+2026-10-11 19:44:33,599 | INFO | Final model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\04_Final_Model
+2026-10-11 19:44:33,600 | INFO | Final model label: ExtraTrees_Optuna
+2026-10-11 19:44:33,601 | INFO | Final estimator: ExtraTrees
+2026-10-11 19:44:33,601 | INFO | Final parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-10-11 19:44:33,920 | INFO | Final model saved: FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\04_Final_Model\FINAL_BEST_MODEL.pkl
+2026-10-11 19:44:33,922 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\05_SHAP
+2026-10-11 19:44:33,923 | INFO | 
+2026-10-11 19:44:33,925 | INFO | ====================================================================================================
+2026-10-11 19:44:33,926 | INFO | STARTING SHAP ANALYSIS
+2026-10-11 19:44:33,926 | INFO | ====================================================================================================
+2026-10-11 19:44:33,927 | INFO | Model: ExtraTrees_Optuna
+2026-10-11 19:44:33,927 | INFO | Model-training rows: 3,810
+2026-10-11 19:44:33,928 | INFO | SHAP explanation rows: 3,810
+2026-10-11 19:44:33,929 | INFO | SHAP_MAX_SAMPLES: None
+2026-10-11 19:44:33,929 | INFO | SHAP sample mode: ALL_DATA
+2026-10-11 19:44:33,930 | INFO | SHAP batch size: 200
+2026-10-11 19:44:33,930 | INFO | SHAP feature perturbation: tree_path_dependent
+2026-10-11 19:44:33,931 | INFO | SHAP check_additivity: False
+2026-10-11 19:44:34,042 | INFO | Fitting final model on ALL selected data...
+2026-10-11 19:44:34,042 | INFO | Target training scale: 1x; SHAP output units are scaled target units.
+2026-10-11 19:44:34,263 | INFO | Final model fitting completed.
+2026-10-11 19:44:34,269 | INFO | Creating TreeExplainer...
+2026-10-11 19:44:34,304 | INFO | TreeExplainer created successfully.
+2026-10-11 19:44:34,310 | INFO | SHAP configuration changed; invalidating old SHAP checkpoints.
+2026-10-11 19:44:34,313 | INFO | Calculating SHAP batch 1/20 (0:200; 200 samples)...
+2026-10-11 19:44:47,040 | INFO | SHAP batch 1/20 completed in 12.73 s | progress 200/3,810 (5.2%) | rate 15.25 samples/s | ETA 3.9 min
+2026-10-11 19:44:47,045 | INFO | Calculating SHAP batch 2/20 (200:400; 200 samples)...
+2026-10-11 19:44:59,667 | INFO | SHAP batch 2/20 completed in 12.62 s | progress 400/3,810 (10.5%) | rate 15.54 samples/s | ETA 3.7 min
+2026-10-11 19:44:59,667 | INFO | Calculating SHAP batch 3/20 (400:600; 200 samples)...
+2026-10-11 19:45:12,395 | INFO | SHAP batch 3/20 completed in 12.72 s | progress 600/3,810 (15.7%) | rate 15.60 samples/s | ETA 3.4 min
+2026-10-11 19:45:12,395 | INFO | Calculating SHAP batch 4/20 (600:800; 200 samples)...
+2026-10-11 19:45:25,060 | INFO | SHAP batch 4/20 completed in 12.66 s | progress 800/3,810 (21.0%) | rate 15.65 samples/s | ETA 3.2 min
+2026-10-11 19:45:25,060 | INFO | Calculating SHAP batch 5/20 (800:1,000; 200 samples)...
+2026-10-11 19:45:37,885 | INFO | SHAP batch 5/20 completed in 12.83 s | progress 1,000/3,810 (26.2%) | rate 15.63 samples/s | ETA 3.0 min
+2026-10-11 19:45:37,888 | INFO | Calculating SHAP batch 6/20 (1,000:1,200; 200 samples)...
+2026-10-11 19:45:50,398 | INFO | SHAP batch 6/20 completed in 12.51 s | progress 1,200/3,810 (31.5%) | rate 15.69 samples/s | ETA 2.8 min
+2026-10-11 19:45:50,398 | INFO | Calculating SHAP batch 7/20 (1,200:1,400; 200 samples)...
+2026-10-11 19:46:02,981 | INFO | SHAP batch 7/20 completed in 12.58 s | progress 1,400/3,810 (36.7%) | rate 15.72 samples/s | ETA 2.6 min
+2026-10-11 19:46:02,981 | INFO | Calculating SHAP batch 8/20 (1,400:1,600; 200 samples)...
+2026-10-11 19:46:15,618 | INFO | SHAP batch 8/20 completed in 12.64 s | progress 1,600/3,810 (42.0%) | rate 15.73 samples/s | ETA 2.3 min
+2026-10-11 19:46:15,618 | INFO | Calculating SHAP batch 9/20 (1,600:1,800; 200 samples)...
+2026-10-11 19:46:28,186 | INFO | SHAP batch 9/20 completed in 12.57 s | progress 1,800/3,810 (47.2%) | rate 15.75 samples/s | ETA 2.1 min
+2026-10-11 19:46:28,195 | INFO | Calculating SHAP batch 10/20 (1,800:2,000; 200 samples)...
+2026-10-11 19:46:40,820 | INFO | SHAP batch 10/20 completed in 12.63 s | progress 2,000/3,810 (52.5%) | rate 15.76 samples/s | ETA 1.9 min
+2026-10-11 19:46:40,820 | INFO | Calculating SHAP batch 11/20 (2,000:2,200; 200 samples)...
+2026-10-11 19:46:53,425 | INFO | SHAP batch 11/20 completed in 12.60 s | progress 2,200/3,810 (57.7%) | rate 15.77 samples/s | ETA 1.7 min
+2026-10-11 19:46:53,425 | INFO | Calculating SHAP batch 12/20 (2,200:2,400; 200 samples)...
+2026-10-11 19:47:06,165 | INFO | SHAP batch 12/20 completed in 12.74 s | progress 2,400/3,810 (63.0%) | rate 15.76 samples/s | ETA 1.5 min
+2026-10-11 19:47:06,165 | INFO | Calculating SHAP batch 13/20 (2,400:2,600; 200 samples)...
+2026-10-11 19:47:18,981 | INFO | SHAP batch 13/20 completed in 12.82 s | progress 2,600/3,810 (68.2%) | rate 15.75 samples/s | ETA 1.3 min
+2026-10-11 19:47:18,981 | INFO | Calculating SHAP batch 14/20 (2,600:2,800; 200 samples)...
+2026-10-11 19:47:32,152 | INFO | SHAP batch 14/20 completed in 13.17 s | progress 2,800/3,810 (73.5%) | rate 15.71 samples/s | ETA 1.1 min
+2026-10-11 19:47:32,152 | INFO | Calculating SHAP batch 15/20 (2,800:3,000; 200 samples)...
+2026-10-11 19:47:45,277 | INFO | SHAP batch 15/20 completed in 13.12 s | progress 3,000/3,810 (78.7%) | rate 15.68 samples/s | ETA 0.9 min
+2026-10-11 19:47:45,277 | INFO | Calculating SHAP batch 16/20 (3,000:3,200; 200 samples)...
+2026-10-11 19:47:58,124 | INFO | SHAP batch 16/20 completed in 12.85 s | progress 3,200/3,810 (84.0%) | rate 15.67 samples/s | ETA 0.6 min
+2026-10-11 19:47:58,125 | INFO | Calculating SHAP batch 17/20 (3,200:3,400; 200 samples)...
+2026-10-11 19:48:10,647 | INFO | SHAP batch 17/20 completed in 12.52 s | progress 3,400/3,810 (89.2%) | rate 15.69 samples/s | ETA 0.4 min
+2026-10-11 19:48:10,647 | INFO | Calculating SHAP batch 18/20 (3,400:3,600; 200 samples)...
+2026-10-11 19:48:22,973 | INFO | SHAP batch 18/20 completed in 12.33 s | progress 3,600/3,810 (94.5%) | rate 15.72 samples/s | ETA 0.2 min
+2026-10-11 19:48:22,975 | INFO | Calculating SHAP batch 19/20 (3,600:3,800; 200 samples)...
+2026-10-11 19:48:35,599 | INFO | SHAP batch 19/20 completed in 12.62 s | progress 3,800/3,810 (99.7%) | rate 15.72 samples/s | ETA 0.0 min
+2026-10-11 19:48:35,599 | INFO | Calculating SHAP batch 20/20 (3,800:3,810; 10 samples)...
+2026-10-11 19:48:36,250 | INFO | SHAP batch 20/20 completed in 0.65 s | progress 3,810/3,810 (100.0%) | rate 15.72 samples/s | ETA 0.0 min
+2026-10-11 19:48:36,250 | INFO | SHAP matrix shape: (3810, 8)
+2026-10-11 19:48:36,288 | INFO | SHAP additivity diagnostic on first 50 SHAP rows: max error = 1.108488e-15
+2026-10-11 19:48:41,427 | INFO | SHAP COMPLETED in 247.50 seconds (4.13 minutes)
+2026-10-11 19:48:41,427 | INFO | SHAP matrix exported: 3,810 rows × 8 features
+2026-10-11 19:48:41,427 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite_TE_predictor_R1_MTP _20_09_2026\FINAL_RESULTS_24_09_2026_final2\Figure_of_Merit_zT\05_SHAP
+2026-10-11 19:48:41,453 | INFO | 
+2026-10-11 19:48:41,453 | INFO | ====================================================================================================
+2026-10-11 19:48:41,453 | INFO | FINISHED: Figure of Merit zT
+2026-10-11 19:48:41,455 | INFO | FINAL MODEL: ExtraTrees_Optuna
+2026-10-11 19:48:41,455 | INFO | FINAL GROUP-CV R2: 0.797874
+2026-10-11 19:48:41,456 | INFO | ====================================================================================================
+2026-10-13 22:25:16,401 | INFO | 
+2026-10-13 22:25:16,403 | INFO | ####################################################################################################
+2026-10-13 22:25:16,404 | INFO | STARTING PIPELINE FOR: Figure of Merit zT
+2026-10-13 22:25:16,404 | INFO | ####################################################################################################
+2026-10-13 22:25:16,422 | INFO | Available sheets: ['seebeck', 'sigma', 'kappa', 'zT']
+2026-10-13 22:25:17,451 | INFO | Rows loaded: 3,863
+2026-10-13 22:25:17,451 | INFO | Columns loaded: 29
+2026-10-13 22:25:17,452 | INFO | Composition column: composition
+2026-10-13 22:25:17,453 | INFO | Target column: zT
+2026-10-13 22:25:17,455 | INFO | Removed missing target rows: 0
+2026-10-13 22:25:17,457 | INFO | Applied target bounds [0.0, 0.5]; removed 53 rows.
+2026-10-13 22:25:17,531 | INFO | Removed invalid compositions: 0
+2026-10-13 22:25:17,539 | INFO | Removed exact duplicate rows: 0
+2026-10-13 22:25:17,540 | INFO | Final usable rows: 3,810
+2026-10-13 22:25:17,541 | INFO | Unique compositions: 346
+2026-10-13 22:25:19,014 | INFO | Raw numeric features: 23
+2026-10-13 22:25:19,172 | INFO | Correlation filtering: 23 input descriptors -> 16 retained representatives; 7 removed.
+2026-10-13 22:25:19,174 | INFO | No correlated group is removed wholesale: one representative is retained.
+2026-10-13 22:25:19,176 | INFO | Running Group-RFECV on 16 features (evaluating exactly 1–16 features)...
+2026-10-13 22:25:59,779 | INFO | RFECV absolute maximum: 7 features (R²=0.793781).
+2026-10-13 22:25:59,780 | INFO | RFE stable onset: 6 features; selected 8 features after adding 2 feature(s) inside the stable region (requested buffer=2).
+2026-10-13 22:25:59,780 | INFO | Only one optimization point/line is used for the RFE plot: the stable optimum.
+2026-10-13 22:26:00,960 | INFO | 
+2026-10-13 22:26:00,962 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:00,962 | INFO | DEFAULT MODEL: RandomForest
+2026-10-13 22:26:00,962 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:00,964 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\RandomForest
+2026-10-13 22:26:05,860 | INFO | RandomForest: R2=0.735988
+2026-10-13 22:26:05,860 | INFO | 
+2026-10-13 22:26:05,860 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:05,860 | INFO | DEFAULT MODEL: ExtraTrees
+2026-10-13 22:26:05,860 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:05,860 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\ExtraTrees
+2026-10-13 22:26:10,473 | INFO | ExtraTrees: R2=0.791646
+2026-10-13 22:26:10,473 | INFO | 
+2026-10-13 22:26:10,473 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:10,473 | INFO | DEFAULT MODEL: GradientBoost
+2026-10-13 22:26:10,473 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:10,473 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\GradientBoost
+2026-10-13 22:26:14,931 | INFO | GradientBoost: R2=0.725146
+2026-10-13 22:26:14,932 | INFO | 
+2026-10-13 22:26:14,932 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:14,932 | INFO | DEFAULT MODEL: AdaBoostRegressor
+2026-10-13 22:26:14,932 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:14,932 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\AdaBoostRegressor
+2026-10-13 22:26:17,460 | INFO | AdaBoostRegressor: R2=0.624549
+2026-10-13 22:26:17,462 | INFO | 
+2026-10-13 22:26:17,462 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:17,462 | INFO | DEFAULT MODEL: XGBoost
+2026-10-13 22:26:17,464 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:17,464 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\XGBoost
+2026-10-13 22:26:20,506 | INFO | XGBoost: R2=0.745870
+2026-10-13 22:26:20,506 | INFO | 
+2026-10-13 22:26:20,507 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:20,507 | INFO | DEFAULT MODEL: LightGBM
+2026-10-13 22:26:20,507 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:20,509 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\LightGBM
+2026-10-13 22:26:23,182 | INFO | LightGBM: R2=0.745809
+2026-10-13 22:26:23,182 | INFO | 
+2026-10-13 22:26:23,182 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:23,182 | INFO | DEFAULT MODEL: CatBoost
+2026-10-13 22:26:23,182 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:23,182 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\CatBoost
+2026-10-13 22:26:27,007 | INFO | CatBoost: R2=0.763789
+2026-10-13 22:26:27,007 | INFO | 
+2026-10-13 22:26:27,009 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:27,009 | INFO | DEFAULT MODEL: HistGradientBoosting
+2026-10-13 22:26:27,009 | INFO | ------------------------------------------------------------------------------------------
+2026-10-13 22:26:27,011 | INFO | Model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\02_Default_Models\HistGradientBoosting
+2026-10-13 22:26:29,839 | INFO | HistGradientBoosting: R2=0.745071
+2026-10-13 22:26:29,869 | INFO | 
+2026-10-13 22:26:29,869 | INFO | ==========================================================================================
+2026-10-13 22:26:29,872 | INFO | OPTUNA MODEL: AdaBoostRegressor
+2026-10-13 22:26:29,873 | INFO | ==========================================================================================
+2026-10-13 22:26:29,874 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\AdaBoostRegressor
+2026-10-13 22:26:30,577 | INFO | AdaBoostRegressor: existing trials=1000, new trials=0
+2026-10-13 22:26:30,577 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:26:30,739 | INFO | Optuna trial states for AdaBoostRegressor: {'COMPLETE': 1000}
+2026-10-13 22:26:30,749 | INFO | Best Optuna objective for AdaBoostRegressor: 0.786247
+2026-10-13 22:26:30,749 | INFO | Best parameters: {'n_estimators': 558, 'learning_rate': 0.08481342961987534, 'loss': 'linear', 'max_depth': 9, 'min_samples_split': 2, 'min_samples_leaf': 1}
+2026-10-13 22:26:50,103 | INFO | Re-evaluated AdaBoostRegressor_Optuna: Group-CV R2=0.770516
+2026-10-13 22:26:50,104 | INFO | 
+2026-10-13 22:26:50,104 | INFO | ==========================================================================================
+2026-10-13 22:26:50,104 | INFO | OPTUNA MODEL: RandomForest
+2026-10-13 22:26:50,104 | INFO | ==========================================================================================
+2026-10-13 22:26:50,108 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\RandomForest
+2026-10-13 22:26:50,555 | INFO | RandomForest: existing trials=1000, new trials=0
+2026-10-13 22:26:50,555 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:26:50,888 | INFO | Optuna trial states for RandomForest: {'COMPLETE': 1000}
+2026-10-13 22:26:50,899 | INFO | Best Optuna objective for RandomForest: 0.778913
+2026-10-13 22:26:50,900 | INFO | Best parameters: {'n_estimators': 262, 'max_depth': 29, 'min_samples_split': 2, 'min_samples_leaf': 2, 'max_features': 'log2', 'bootstrap': True}
+2026-10-13 22:26:53,917 | INFO | Re-evaluated RandomForest_Optuna: Group-CV R2=0.764097
+2026-10-13 22:26:53,921 | INFO | 
+2026-10-13 22:26:53,922 | INFO | ==========================================================================================
+2026-10-13 22:26:53,923 | INFO | OPTUNA MODEL: ExtraTrees
+2026-10-13 22:26:53,924 | INFO | ==========================================================================================
+2026-10-13 22:26:53,925 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\ExtraTrees
+2026-10-13 22:26:54,557 | INFO | ExtraTrees: existing trials=1000, new trials=0
+2026-10-13 22:26:54,559 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:26:54,779 | INFO | Optuna trial states for ExtraTrees: {'COMPLETE': 1000}
+2026-10-13 22:26:54,790 | INFO | Best Optuna objective for ExtraTrees: 0.802664
+2026-10-13 22:26:54,791 | INFO | Best parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-10-13 22:26:57,479 | INFO | Re-evaluated ExtraTrees_Optuna: Group-CV R2=0.797874
+2026-10-13 22:26:57,484 | INFO | 
+2026-10-13 22:26:57,485 | INFO | ==========================================================================================
+2026-10-13 22:26:57,486 | INFO | OPTUNA MODEL: GradientBoost
+2026-10-13 22:26:57,487 | INFO | ==========================================================================================
+2026-10-13 22:26:57,488 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\GradientBoost
+2026-10-13 22:26:58,096 | INFO | GradientBoost: existing trials=1000, new trials=0
+2026-10-13 22:26:58,098 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:26:58,319 | INFO | Optuna trial states for GradientBoost: {'COMPLETE': 1000}
+2026-10-13 22:26:58,330 | INFO | Best Optuna objective for GradientBoost: 0.781869
+2026-10-13 22:26:58,331 | INFO | Best parameters: {'n_estimators': 571, 'learning_rate': 0.010747740529959452, 'max_depth': 10, 'min_samples_split': 8, 'min_samples_leaf': 10, 'subsample': 0.9542597370032389, 'max_features': 'sqrt'}
+2026-10-13 22:27:07,388 | INFO | Re-evaluated GradientBoost_Optuna: Group-CV R2=0.764680
+2026-10-13 22:27:07,391 | INFO | 
+2026-10-13 22:27:07,392 | INFO | ==========================================================================================
+2026-10-13 22:27:07,393 | INFO | OPTUNA MODEL: XGBoost
+2026-10-13 22:27:07,393 | INFO | ==========================================================================================
+2026-10-13 22:27:07,394 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\XGBoost
+2026-10-13 22:27:08,369 | INFO | XGBoost: existing trials=999, new trials=1
+2026-10-13 22:27:08,369 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:27:10,521 | INFO | Optuna trial states for XGBoost: {'COMPLETE': 1000}
+2026-10-13 22:27:10,528 | INFO | Best Optuna objective for XGBoost: 0.773747
+2026-10-13 22:27:10,529 | INFO | Best parameters: {'n_estimators': 501, 'max_depth': 5, 'learning_rate': 0.017993673358079762, 'min_child_weight': 3, 'subsample': 0.748179150998693, 'colsample_bytree': 0.8169449486377374, 'gamma': 0.0004357111841172785, 'reg_alpha': 1e-06, 'reg_lambda': 2.388349967888578}
+2026-10-13 22:27:13,661 | INFO | Re-evaluated XGBoost_Optuna: Group-CV R2=0.773747
+2026-10-13 22:27:13,666 | INFO | 
+2026-10-13 22:27:13,667 | INFO | ==========================================================================================
+2026-10-13 22:27:13,667 | INFO | OPTUNA MODEL: LightGBM
+2026-10-13 22:27:13,667 | INFO | ==========================================================================================
+2026-10-13 22:27:13,670 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\LightGBM
+2026-10-13 22:27:14,719 | INFO | LightGBM: existing trials=1000, new trials=0
+2026-10-13 22:27:14,721 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:27:15,026 | INFO | Optuna trial states for LightGBM: {'COMPLETE': 1000}
+2026-10-13 22:27:15,041 | INFO | Best Optuna objective for LightGBM: 0.776057
+2026-10-13 22:27:15,043 | INFO | Best parameters: {'n_estimators': 397, 'learning_rate': 0.017057746256997422, 'num_leaves': 69, 'max_depth': 6, 'min_child_samples': 13, 'subsample': 0.7944795403982946, 'colsample_bytree': 0.6212271541829595, 'reg_alpha': 1.3764587049008845e-06, 'reg_lambda': 0.5874385549873675}
+2026-10-13 22:27:21,955 | INFO | Re-evaluated LightGBM_Optuna: Group-CV R2=0.758518
+2026-10-13 22:27:21,959 | INFO | 
+2026-10-13 22:27:21,960 | INFO | ==========================================================================================
+2026-10-13 22:27:21,964 | INFO | OPTUNA MODEL: CatBoost
+2026-10-13 22:27:21,965 | INFO | ==========================================================================================
+2026-10-13 22:27:21,966 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\CatBoost
+2026-10-13 22:27:22,672 | INFO | CatBoost: existing trials=1000, new trials=0
+2026-10-13 22:27:22,672 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:27:22,919 | INFO | Optuna trial states for CatBoost: {'COMPLETE': 1000}
+2026-10-13 22:27:22,942 | INFO | Best Optuna objective for CatBoost: 0.792814
+2026-10-13 22:27:22,943 | INFO | Best parameters: {'iterations': 486, 'depth': 10, 'learning_rate': 0.02960929581346208, 'l2_leaf_reg': 0.1249003713165392, 'random_strength': 9.679113166392444, 'bagging_temperature': 3.7355017882561574}
+2026-10-13 22:27:59,221 | INFO | Re-evaluated CatBoost_Optuna: Group-CV R2=0.783698
+2026-10-13 22:27:59,225 | INFO | 
+2026-10-13 22:27:59,226 | INFO | ==========================================================================================
+2026-10-13 22:27:59,227 | INFO | OPTUNA MODEL: HistGradientBoosting
+2026-10-13 22:27:59,228 | INFO | ==========================================================================================
+2026-10-13 22:27:59,229 | INFO | Optuna output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\03_Optuna\HistGradientBoosting
+2026-10-13 22:27:59,742 | INFO | HistGradientBoosting: existing trials=1000, new trials=0
+2026-10-13 22:27:59,742 | INFO | Optuna pruning: DISABLED — every trial will complete all GroupKFold folds.
+2026-10-13 22:27:59,917 | INFO | Optuna trial states for HistGradientBoosting: {'COMPLETE': 1000}
+2026-10-13 22:27:59,928 | INFO | Best Optuna objective for HistGradientBoosting: 0.761163
+2026-10-13 22:27:59,929 | INFO | Best parameters: {'max_iter': 540, 'learning_rate': 0.00824842751473054, 'max_leaf_nodes': 30, 'max_depth': 11, 'min_samples_leaf': 36, 'l2_regularization': 5.159370752897872e-08}
+2026-10-13 22:28:05,729 | INFO | Re-evaluated HistGradientBoosting_Optuna: Group-CV R2=0.742783
+2026-10-13 22:28:05,796 | INFO | Final model output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\04_Final_Model
+2026-10-13 22:28:05,796 | INFO | Final model label: ExtraTrees_Optuna
+2026-10-13 22:28:05,796 | INFO | Final estimator: ExtraTrees
+2026-10-13 22:28:05,796 | INFO | Final parameters: {'n_estimators': 280, 'max_depth': 17, 'min_samples_split': 3, 'min_samples_leaf': 2, 'max_features': 1.0, 'bootstrap': False}
+2026-10-13 22:28:06,069 | INFO | Final model saved: results_PEAP\Figure_of_Merit_zT\04_Final_Model\FINAL_BEST_MODEL.pkl
+2026-10-13 22:28:06,074 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\05_SHAP
+2026-10-13 22:28:06,076 | INFO | 
+2026-10-13 22:28:06,077 | INFO | ====================================================================================================
+2026-10-13 22:28:06,077 | INFO | STARTING SHAP ANALYSIS
+2026-10-13 22:28:06,078 | INFO | ====================================================================================================
+2026-10-13 22:28:06,078 | INFO | Model: ExtraTrees_Optuna
+2026-10-13 22:28:06,079 | INFO | Model-training rows: 3,810
+2026-10-13 22:28:06,079 | INFO | SHAP explanation rows: 3,810
+2026-10-13 22:28:06,079 | INFO | SHAP_MAX_SAMPLES: None
+2026-10-13 22:28:06,080 | INFO | SHAP sample mode: ALL_DATA
+2026-10-13 22:28:06,080 | INFO | SHAP batch size: 200
+2026-10-13 22:28:06,081 | INFO | SHAP feature perturbation: tree_path_dependent
+2026-10-13 22:28:06,081 | INFO | SHAP check_additivity: False
+2026-10-13 22:28:06,180 | INFO | Fitting final model on ALL selected data...
+2026-10-13 22:28:06,180 | INFO | Target training scale: 1x; SHAP output units are scaled target units.
+2026-10-13 22:28:06,434 | INFO | Final model fitting completed.
+2026-10-13 22:28:06,440 | INFO | Creating TreeExplainer...
+2026-10-13 22:28:06,467 | INFO | TreeExplainer created successfully.
+2026-10-13 22:28:06,489 | INFO | SHAP batch 1/20 loaded from checkpoint (0:200)
+2026-10-13 22:28:06,496 | INFO | SHAP batch 2/20 loaded from checkpoint (200:400)
+2026-10-13 22:28:06,507 | INFO | SHAP batch 3/20 loaded from checkpoint (400:600)
+2026-10-13 22:28:06,515 | INFO | SHAP batch 4/20 loaded from checkpoint (600:800)
+2026-10-13 22:28:06,523 | INFO | SHAP batch 5/20 loaded from checkpoint (800:1,000)
+2026-10-13 22:28:06,533 | INFO | SHAP batch 6/20 loaded from checkpoint (1,000:1,200)
+2026-10-13 22:28:06,547 | INFO | SHAP batch 7/20 loaded from checkpoint (1,200:1,400)
+2026-10-13 22:28:06,552 | INFO | SHAP batch 8/20 loaded from checkpoint (1,400:1,600)
+2026-10-13 22:28:06,559 | INFO | SHAP batch 9/20 loaded from checkpoint (1,600:1,800)
+2026-10-13 22:28:06,567 | INFO | SHAP batch 10/20 loaded from checkpoint (1,800:2,000)
+2026-10-13 22:28:06,575 | INFO | SHAP batch 11/20 loaded from checkpoint (2,000:2,200)
+2026-10-13 22:28:06,585 | INFO | SHAP batch 12/20 loaded from checkpoint (2,200:2,400)
+2026-10-13 22:28:06,592 | INFO | SHAP batch 13/20 loaded from checkpoint (2,400:2,600)
+2026-10-13 22:28:06,599 | INFO | SHAP batch 14/20 loaded from checkpoint (2,600:2,800)
+2026-10-13 22:28:06,609 | INFO | SHAP batch 15/20 loaded from checkpoint (2,800:3,000)
+2026-10-13 22:28:06,617 | INFO | SHAP batch 16/20 loaded from checkpoint (3,000:3,200)
+2026-10-13 22:28:06,624 | INFO | SHAP batch 17/20 loaded from checkpoint (3,200:3,400)
+2026-10-13 22:28:06,635 | INFO | SHAP batch 18/20 loaded from checkpoint (3,400:3,600)
+2026-10-13 22:28:06,642 | INFO | SHAP batch 19/20 loaded from checkpoint (3,600:3,800)
+2026-10-13 22:28:06,648 | INFO | SHAP batch 20/20 loaded from checkpoint (3,800:3,810)
+2026-10-13 22:28:06,649 | INFO | SHAP matrix shape: (3810, 8)
+2026-10-13 22:28:06,687 | INFO | SHAP additivity diagnostic on first 50 SHAP rows: max error = 1.108488e-15
+2026-10-13 22:28:11,139 | INFO | SHAP COMPLETED in 5.06 seconds (0.08 minutes)
+2026-10-13 22:28:11,139 | INFO | SHAP matrix exported: 3,810 rows × 8 features
+2026-10-13 22:28:11,139 | INFO | SHAP output directory: D:\ML_Work\ML Work Folder\Perovskite TE-Predictor\Perovskite TE Predictor_R1_MTP_final\results_PEAP\Figure_of_Merit_zT\05_SHAP
+2026-10-13 22:28:11,165 | INFO | 
+2026-10-13 22:28:11,166 | INFO | ====================================================================================================
+2026-10-13 22:28:11,166 | INFO | FINISHED: Figure of Merit zT
+2026-10-13 22:28:11,168 | INFO | FINAL MODEL: ExtraTrees_Optuna
+2026-10-13 22:28:11,168 | INFO | FINAL GROUP-CV R2: 0.797874
+2026-10-13 22:28:11,169 | INFO | ====================================================================================================
