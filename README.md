@@ -27,7 +27,7 @@ The core objective of this project is not only accurate prediction, but also sci
 - 🤖 Ensemble machine learning models (RF, Extra Trees, CatBoost, XGBoost, LightGBM)
 - ⚙️ Automated hyperparameter optimization using **Optuna**
 - 🧠 Explainable AI using **SHAP** for physical interpretation
-- 🌡 Temperature-dependent predictions (300–1100 K)
+- 🌡 Temperature-dependent predictions (300–1273 K)
 - 🌐 Interactive **Streamlit web application**
 - 📦 Ready-to-use serialized models for deployment
 
@@ -143,7 +143,7 @@ All SHAP artifacts are exported for further analysis.
 ### Capabilities
 - User-defined oxide compositions (e.g. `La0.2Ca0.8TiO3`)
 - Automatic A-site and B-site validation
-- Temperature-dependent predictions (300–1100 K)
+- Temperature-dependent predictions (300–1273 K)
 - Interactive Plotly visualizations
 - Physics-consistent feature reconstruction
 - Debug panel for transparency
